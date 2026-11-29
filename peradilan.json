@@ -1,0 +1,41 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamil Aqdiyah (Syarat & Etika Hakim/Qadhi)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام الأقضية والشهادات (ولا يجوز أن يلي القضاء إلا من استكملت فيه خمس عشرة خصلة الإسلام والبلوغ والعقل والحرية والذكورية والعدالة ومعرفة أحكام الكتاب والسنة ومعرفة الإجماع ومعرفة الاختلاف ومعرفة طرق الاجتهاد ومعرفة طرف من لسان العرب وتفسير كتاب الله تعالى وأن يكون سميعاً وأن يكون بصيراً وأن يكون كاتباً وأن يكون مستيقظاً)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum pengadilan lan kesaksian. Ora wenang dadi hakim (qadhi) kejaba wong kang sampurna syarate: Islam, baligh, berakal, merdeka, lanang, adil, paham hukum Al-Qur'an, Hadits, Ijma', khilaf ulama, ijtihad, basa Arab, sehat pangrungu lan pandelengane, bisa nulis, sarta cerdas/waspada.",
+        "translation": "Kitab Hukum-Hukum Peradilan dan Kesaksian. Tidak boleh menjabat sebagai hakim (qadhi) kecuali orang yang memenuhi syarat: Islam, baligh, berakal, merdeka, laki-laki, adil, menguasai hukum Al-Qur'an, Sunnah, Ijma', perbedaan pendapat ulama, metode ijtihad, bahasa Arab dan tafsir, sehat pendengaran dan penglihatan, mampu menulis, serta cermat."
+      },
+      {
+        "id": 2,
+        "arabic": "(ويسوي بين الخصمين في ثلاثة أشياء في المجلس واللفظ واللحظ، ولا يجوز له أن يقبل الهدية من أهل عمله، ويجتنب القضاء في عشرة مواضع عند الغضب والجوع والعطش وشدة الشهوة والحزن والفرح المفرط وعند المرض ومدافعة الأخبثين وعند النعاس وشدة الحر والبرد)",
+        "makna_gandul": "Lan hakim wajib adil nyamakake wong loro kang perkara ing telung bab: panggonan lungguh, omongan, lan pandelengan. Haram hakim nampa hadiah saking wong ing wilayah kerjane. Lan makruh mutusake perkara nalika nesu, luwe, ngelak, susah, bungah banget, lara, ngempet pipis/BAB, ngantuk, utawa panas/adhem banget.",
+        "translation": "Hakim wajib menyamakan perlakuan terhadap kedua pihak yang bersengketa dalam tempat duduk, tutur kata, dan pandangan. Haram baginya menerima hadiah dari warga di wilayah tugasnya. Ia juga dilarang memutus perkara dalam kondisi emosi/fisik tidak stabil seperti marah, lapar, haus, sedih, terlalu gembira, sakit, menahan buang air, mengantuk, atau cuaca ekstrem."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Pembagian Harta Bersama (Qismah) & Gugatan (Da'wa)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (وإذا كان مع المدعي بينة سمعها الحاكم وحكم له بها، وإن لم تكن له بينة فالقول قول المدعى عليه بيمينه، فإن نكل عن اليمين ردت على المدعي فيحلف ويستحق)",
+        "makna_gandul": "Utawi iki iku fashl: Lamun wong kang nggugat (mudda'i) nduweni bukti/saksi, hakim ngrungokake lan mutusake kanggo dheweke. Lamun ora duwe bukti, sing ditampa yaiku omongane wong kang digugat (mudda'a 'alaih) kelawan sumpah; yen ora gelem sumpah, sumpah dibalekake maring penggugat.",
+        "translation": "Pasal: Apabila penggugat (mudda'i) memiliki bukti/saksi, hakim menerimanya dan memenangkan gugatannya. Jika tidak memiliki bukti, maka yang diterima adalah pernyataan tergugat disertai sumpahnya; jika tergugat menolak bersumpah, sumpah dikembalikan kepada penggugat untuk menguatkan haknya."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Syarat Saksi (Syahadat)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (ولا تقبل الشهادة إلا ممن اجتمعت فيه خمس خصال الإسلام والبلوغ والعقل والحرية والعدالة، وللعدالة خمس شرائط أن يكون مجتنباً للكبائر غير مصر على القليل من الصغائر سليم السريرة مأموناً عند الغضب محافظاً على مروءة مثله)",
+        "makna_gandul": "Utawi iki iku fashl: Ora ditampa kesaksian kejaba saking wong kang duwe limang sifat: Islam, baligh, berakal, merdeka, lan adil. Syarate adil iku lima: ngedohi dosa gedhe, ora terus-terusan nglakoni dosa cilik, resik atine, bisa dipercaya nalika nesu, lan njaga kehormatan (muru'ah).",
+        "translation": "Pasal: Kesaksian tidak diterima kecuali dari orang yang memenuhi lima syarat: Islam, baligh, berakal, merdeka, dan adil. Syarat adil ada lima: menjauhi dosa besar, tidak terus-menerus melakukan dosa kecil, baik akidahnya, terjaga sikapnya saat marah, dan memelihara kehormatan diri (muru'ah)."
+      }
+    ]
+  }
+]
