@@ -1,0 +1,17 @@
+[
+  {
+    "id": "thaharah",
+    "kitab_title": "Kitab Thaharah",
+    "file": "thaharah.json"
+  },
+  {
+    "id": "shalat",
+    "kitab_title": "Kitab Shalat",
+    "file": "shalat.json"
+  },
+  {
+    "id": "zakat",
+    "kitab_title": "Kitab Zakat",
+    "file": "zakat.json"
+  }
+]
