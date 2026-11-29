@@ -18,5 +18,25 @@
     "id": "puasa",
     "kitab_title": "Kitab Shiyam (Puasa)",
     "file": "puasa.json"
+  },
+  {
+    "id": "haji",
+    "kitab_title": "Kitab Haji",
+    "file": "haji.json"
+  },
+  {
+    "id": "jual_beli",
+    "kitab_title": "Kitab Buyu' (Jual Beli)",
+    "file": "jual_beli.json"
+  },
+  {
+    "id": "waris",
+    "kitab_title": "Kitab Faraidh & Wasiat",
+    "file": "waris.json"
+  },
+  {
+    "id": "nikah",
+    "kitab_title": "Kitab Nikah",
+    "file": "nikah.json"
   }
 ]
