@@ -1,0 +1,19 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamis Sabqi war Ramyi (Perlombaan & Memanah)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام السبق والرمي (تصح المسابقة على الدواب والمناضلة بالسهام إذا كانت المسافة معلومة وصفة المناضلة معلومة، ويخرج العوض أحد المتسابقين حتى إنه إذا سبق استرده وإن سبق أخذه صاحبه له)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum balapan lan manah. Sah opo balapan nunggang kewan (jaran/unta) lan lomba manah lamun jarake jelas lan tata carane jelas. Lan wenang ngetokake hadiah saking salah sijine peserta: yen dheweke menang dijupuk bali, yen kalah dijupuk lawane.",
+        "translation": "Kitab Hukum-Hukum Perlombaan dan Memanah. Sah hukumnya mengadakan perlombaan pacuan hewan (kuda/unta) dan lomba memanah apabila jarak dan tata caranya jelas. Salah satu peserta boleh mengeluarkan hadiah: jika ia menang hadiahnya diambil kembali, jika kalah diambil oleh lawannya."
+      },
+      {
+        "id": 2,
+        "arabic": "(وإن أخرجاه معاً لم يجز إلا أن يدخلا بينهما محللاً فإن سبق أخذ العوض وإن سبق لم يغرم)",
+        "makna_gandul": "Lan lamun wong loro mau padha-padha ngetokake hadiah mongko ora wenang (dadi judi), kejaba nglebokake peserta katelu kang diarani muhallil (ora melu bayar): yen muhallil menang oleh hadiah, yen kalah ora mbayar apa-apa.",
+        "translation": "Jika kedua belah pihak sama-sama mengeluarkan taruhan hadiah, maka tidak diperbolehkan (termasuk judi), kecuali memasukkan peserta ketiga (muhallil) yang tidak ikut membayar: jika muhallil menang ia berhak atas hadiah, jika kalah ia tidak menanggung kerugian apa pun."
+      }
+    ]
+  }
+]
