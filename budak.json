@@ -1,0 +1,41 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamil 'Itqi (Hukum Memerdekakan Budak & Wala')",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام العتق (يصح العتق من كل مالك جائز التصرف في ملكه، ويقع بصريح العتق والكناية مع النية، وإذا أعتق بعض عبد عتق جميعه، وإذا أعتق شركاً له في عبد وهو موسر سرى العتق إلى باقيه وكان عليه قيمة نصيب شريكه)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum merdekakake budak. Sah merdekakake budak saking bendara kang wenang ngelola hartane, kelawan lafadz jelas utawa sindiran sarta niat. Lamun merdekakake sebagian awak budak mongko merdeka kabeh.",
+        "translation": "Kitab Hukum-Hukum Memerdekakan Budak. Memerdekakan budak sah dilakukan oleh pemilik yang cakap hukum, baik dengan ucapan tegas maupun sindiran disertai niat. Jika ia memerdekakan sebagian dari tubuh budak, maka seluruh dirinya otomatis menjadi merdeka."
+      },
+      {
+        "id": 2,
+        "arabic": "(والولاء من حقوق العتق وحكمه حكم التعصيب عند عدمه وينتقل الولاء عن المعتق إلى الذكور من عصبته)",
+        "makna_gandul": "Lan hak wala' (hubungan kekerabatan waris sebab merdekakake budak) iku kalebu hake wong kang merdekakake, hukume kaya ashabah nalika budak mau mati ora duwe ahli waris nasab.",
+        "translation": "Hak wala' (ikatan perwalian/waris karena memerdekakan) adalah hak orang yang memerdekakan; hukumnya seperti ashabah apabila mantan budak wafat tanpa meninggalkan ahli waris nasab."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Tadbir & Kitabah",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والتدبير هو أن يقول لعبده إذا مت فأنت حر فيعتق بعد موته من الثلث... والكتابة مستحبة إذا سألها العبد وكان مأموناً مكتسباً، ولا تصح إلا بمال معلوم ويكون مؤجلاً إلى أجل معلوم أقلها نجمان)",
+        "makna_gandul": "Utawi iki iku fashl: Tadbir yaiku bendara ngendika 'yen aku mati kowe dadi merdeka', mongko merdeka sakwise matine bendara saking sepertelu harta. Dene kitabah (budak nebus awake dhewe kanthi cicilan) iku sunnah dituruti yen budak mau jujur lan bisa nyambut gawe, kanthi nominal jelas lan minimal rong kali cicilan.",
+        "translation": "Pasal: Tadbir adalah pernyataan tuan kepada budaknya 'jika aku wafat engkau merdeka', maka ia merdeka setelah tuannya wafat (diambil dari 1/3 harta). Adapun kitabah (perjanjian budak menebus kemerdekaannya secara cicilan) hukumnya sunnah dikabulkan jika budak tersebut amanah dan mampu bekerja, dengan nominal jelas dan minimal dua kali angsuran."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Ummul Walad (Khatimah / Penutup Kitab Fathul Qorib)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (وإذا أصاب السيد أمته فوضعت ما يتبين فيه شيء من خلق آدمي حرم عليه بيعها ورهنها وهبتها وجاز له التصرف فيها بالاستخدام والوطء، وإذا مات السيد عتقت من رأس ماله قبل الديون والوصايا، وولدها من غيره بمنزلتها) والله أعلم بالصواب وإليه المرجع والمآب",
+        "makna_gandul": "Utawi iki iku fashl: Lamun bendara kumpul karo budak wadone nganti nglairake anak (ummul walad), mongko haram didol, digadekake, utawa dihibahake. Lan nalika bendara mau mati, budak wadon mau langsung merdeka saking pokok hartane sadurunge bayar utang lan wasiat. Wallahu a'lam bish-shawab.",
+        "translation": "Pasal: Apabila seorang tuan menggauli budak wanitanya hingga melahirkan anak (ummul walad), maka haram baginya menjual, menggadaikan, atau menghibahkannya. Apabila tuannya wafat, ia otomatis merdeka dari pokok harta tuannya sebelum pelunasan utang dan wasiat. Wallahu a'lam bish-shawab (Tamat Kitab Fathul Qorib)."
+      }
+    ]
+  }
+]
