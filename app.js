@@ -220,6 +220,17 @@ function renderFathulQorib(chapterData, container) {
     const gandulClass = showGandul ? "" : "hidden";
     const transClass = showTranslation ? "" : "hidden";
 
+    const faidahHTML = item.faidah
+      ? `
+        <div class="faidah-wrapper">
+          <button class="faidah-toggle-btn" onclick="toggleFaidah(this)">💡 Faidah Hasyiyah <span>▼</span></button>
+          <div class="faidah-box hidden">
+            <strong>Intisari Tausyih / Al-Bajuri:</strong> ${escapeHTML(item.faidah)}
+          </div>
+        </div>
+      `
+      : "";
+
     htmlContent += `
       <div class="kitab-card">
         <div class="card-header-meta">
@@ -229,11 +240,20 @@ function renderFathulQorib(chapterData, container) {
         <p class="arabic-text" dir="rtl">${arabic}</p>
         <p class="makna-gandul ${gandulClass}"><strong>Makna Gandul:</strong> ${makna}</p>
         <p class="translation ${transClass}"><strong>Terjemahan:</strong> ${translation}</p>
+        ${faidahHTML}
       </div>
     `;
   });
 
   container.innerHTML = htmlContent;
+}
+
+function toggleFaidah(btnEl) {
+  const box = btnEl.nextElementSibling;
+  const arrow = btnEl.querySelector("span");
+  if (!box) return;
+  const isHidden = box.classList.toggle("hidden");
+  if (arrow) arrow.textContent = isHidden ? "▼" : "▲";
 }
 
 function renderChapterNav() {
