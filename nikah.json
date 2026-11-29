@@ -1,0 +1,109 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamin Nikah (Hukum Nikah, Khitbah & Wali)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام النكاح وما يتعلق به (النكاح مستحب لمن يحتاج إليه، ويجوز للحر أن يجمع بين أربع حرائر... ولا يصح عقد النكاح إلا بولي وشاهدي عدل)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum nikah. Nikah iku sunnah keduwe wong kang butuh nikah. Lan ora sah akad nikah kejaba kelawan anane wali lan saksi loro kang adil.",
+        "translation": "Kitab Hukum-Hukum Nikah dan yang berkaitan dengannya. Menikah hukumnya sunnah bagi orang yang membutuhkannya. Akad nikah tidak sah kecuali dengan adanya wali dan dua orang saksi yang adil."
+      },
+      {
+        "id": 2,
+        "arabic": "(وأولى الولاة الأب ثم الجد أبو الأب ثم الأخ للأب والأم ثم الأخ للأب ثم ابن الأخ للأب والأم ثم ابن الأخ للأب ثم العم ثم ابنه على هذا الترتيب، فإذا عدمت العصبات فالحاكم)",
+        "makna_gandul": "Lan wali nikah kang paling utama yaiku bapak, banjur mbah kakung saking bapak, sedulur lanang kandung, sedulur lanang sebapak, ponakan lanang, paman, sepupu lanang; lamun ora ana kabeh mongko wali hakim.",
+        "translation": "Urutan wali nikah yang paling berhak adalah: ayah, kakek dari pihak ayah, saudara laki-laki kandung, saudara laki-laki seayah, keponakan laki-laki, paman, lalu sepupu laki-laki; apabila tidak ada semuanya maka beralih kepada wali hakim."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Wanita yang Haram Dinikahi (Mahram)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والمحرمات بالنص أربع عشرة سبع بالنسب وهن الأم وإن علت والبنت وإن سفلت والأخت والخالة والعمة وبنت الأخ وبنت الأخت، واثنتان بالرضاع الأم المرضعة والأخت من الرضاع، وأربع بالمصاهرة أم الزوجة والربيبة إذا دخل بالأم وزوجة الأب وزوجة الابن، وواحدة من جهة الجمع وهي أخت الزوجة ولا يجمع بين المرأة وعمتها ولا بين المرأة وخالتها)",
+        "makna_gandul": "Utawi iki iku fashl: Wong wadon kang haram dinikah ana patbelas: pitu sebab nasab (ibu, anak wadon, sedulur wadon, bibi saking ibu, bibi saking bapak, ponakan wadon), loro sebab susuan (ibu susu lan sedulur susuan), papat sebab besanan/mushaharah (ibu mertua, anak tiri yen wis kumpul karo ibune, bojone bapak, lan mantu wadon), lan siji sebab dikumpulake bareng (sedulur wadone bojo, bibine bojo).",
+        "translation": "Pasal: Wanita yang haram dinikahi berjumlah 14 golongan: 7 karena nasab (ibu ke atas, anak perempuan ke bawah, saudari, bibi dari ibu, bibi dari ayah, keponakan perempuan), 2 karena persusuan (ibu susuan dan saudari sesusuan), 4 karena pernikahan (ibu mertua, anak tiri jika sudah berhubungan dengan ibunya, istri ayah/ibu tiri, dan menantu perempuan), serta 1 karena larangan memadu (saudari istri, serta haram memadu wanita dengan bibinya)."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Mahar (Maskawin) & Walimah",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (ويستحب تسمية المهر في النكاح فإن لم يسم صح العقد ووجب المهر بثلاثة أشياء أن يفرضه الزوج على نفسه أو يفرضه الحاكم أو يدخل بها فيجب مهر المثل، وليس لأقل الصداق ولا لأكثره حد، ويجوز أن يتزوجها على منفعة معلومة)",
+        "makna_gandul": "Utawi iki iku fashl: Disunnahake nyebutake mahar nalika akad nikah; lamun ora disebutake akad tetep sah lan wajib mahar mitsil. Ora ana wates paling sithik utawa paling akeh kanggo mahar, lan sah nikah kelawan mahar arupa manfaat kang jelas (kayata mulang Al-Qur'an).",
+        "translation": "Pasal: Disunnahkan menyebutkan mahar saat akad nikah; jika tidak disebutkan, akad tetap sah dan wajib mahar mitsil. Tidak ada batas minimal atau maksimal mahar, dan sah menikah dengan mahar berupa jasa/manfaat yang jelas."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (والوليمة على العرس مستحبة والإجابة إليها واجبة إلا من عذر)",
+        "makna_gandul": "Lan ngadakake walimah (tasyakuran manten) iku sunnah, lan nekani undangan walimah iku wajib kejaba ana udzur syar'i.",
+        "translation": "Mengadakan walimah pernikahan hukumnya sunnah, sedangkan memenuhi undangan walimah hukumnya wajib kecuali ada uzur syar'i."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Pembagian Giliran (Qasm), Nusyuz & Khulu'",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والتسوية في القسم بين الزوجات واجبة... وإذا خاف نشوز المرأة وعظها فإن أبت إلا النشوز هجرها فإن أقامت عليه هجرها وضربها، ويسقط بالنشوز قسمها ونفقتها)",
+        "makna_gandul": "Utawi iki iku fashl: Nyamakake giliran antarane piro-piro bojo iku wajib. Lamun kuwatir bojo wadon nusyuz (mbangkang), mongko dinasihati; lamun tetep mbangkang dipisah turune; lan sebab nusyuz gugur hak giliran lan nafkah e.",
+        "translation": "Pasal: Bersikap adil dalam pembagian giliran bermalam di antara para istri hukumnya wajib. Jika istri menunjukkan nusyuz (pembangkangan), suami menasihatinya, lalu pisah ranjang jika tetap membangkang; dan nusyuz menggugurkan hak giliran serta nafkahnya."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (والخلع جائز على عوض معلوم وتملك به المرأة نفسها ولا رجعة له عليها إلا بنكاح جديد)",
+        "makna_gandul": "Lan khulu' (cerai gugat tebusan) iku wenang kelawan tebusan kang jelas. Kelawan khulu' bojo wadon dadi merdeka (talak bain) lan suami ora bisa rujuk kejaba kelawan akad nikah anyar.",
+        "translation": "Khulu' (perceraian atas permintaan istri dengan tebusan) diperbolehkan dengan imbalan yang jelas. Dengan khulu', istri jatuh talak bain sehingga suami tidak dapat merujuknya kecuali dengan akad nikah baru."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Thalaq (Cerai), Ruju', Ila', Zhihar & Li'an",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والطلاق ضربان صريح وكناية، فالصريح ثلاثة ألفاظ الطلاق والفراق والسراح ولا يفتقر صريح الطلاق إلى النية، والكناية كل لفظ احتمل الطلاق وغيره ويفتقر إلى النية)",
+        "makna_gandul": "Utawi iki iku fashl: Thalaq (pegat) iku ana loro: sharih (jelas) lan kinayah (sindiran). Sharih ana telu lafadz: thalaq, firaq, lan sarah, kang langsung tiba tanpa butuh niat. Kinayah iku tembung sindiran kang butuh niat pegat.",
+        "translation": "Pasal: Talak terbagi dua: sharih (tegas) dan kinayah (sindiran). Lafadz sharih ada tiga (talak, firaq, sarah) yang langsung jatuh tanpa memerlukan niat. Kinayah adalah kalimat sindiran yang hanya menjatuhkan talak jika disertai niat."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (ويملك الحر ثلاث تطليقات... وإذا طلق امرأته واحدة أو اثنتين فله مراجعتها ما لم تنقض عدتها، فإن انقضت عدتها حل له نكاحها بعقد جديد... فإن طلقها ثلاثاً لم تحل له إلا بعد وجود خمس شرائط)",
+        "makna_gandul": "Wong merdeka duwe jatah telung talak. Lamun megat sepisan utawa pindo, wenang rujuk selagine durung entek masa iddahe; lamun wis entek iddah kudu akad nikah anyar. Lamun wis talak telu, ora halal rujuk kejaba bojo wadon mau wis nikah lan kumpul karo wong lanang liya kanthi sah banjur pegat lan entek iddahe.",
+        "translation": "Laki-laki merdeka memiliki hak tiga kali talak. Jika menjatuhkan talak satu atau dua, ia boleh merujuknya selama masih dalam masa iddah; jika iddah habis harus dengan akad nikah baru. Jika sudah talak tiga, tidak halal menikahinya lagi kecuali setelah mantan istri menikah sah dengan pria lain, berhubungan, bercerai, dan selesai masa iddahnya."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Masa Iddah & Hidad (Berkabung)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والمعتدة على ضربين متوفى عنها وغيرها، فالمتوفى عنها زوجها إن كانت حاملاً فعدتها بوضع الحمل وإن كانت حائلاً فعدتها أربعة أشهر وعشرة أيام، وغير المتوفى عنها إن كانت حاملاً فعدتها بوضع الحمل وإن كانت حائلاً وهي من ذوات الحيض فعدتها ثلاثة قروء وهي الأطهار، وإن كانت صغيرة أو آيسة فعدتها ثلاثة أشهر)",
+        "makna_gandul": "Utawi iki iku fashl: Masa iddah iku ana loro: ditinggal mati bojo lan sebab pegat. Ditinggal mati yen meteng iddahe nganti nglairake; yen ora meteng iddahe patang wulan sepuluh dina. Sebab pegat yen meteng nganti nglairake; yen isih haid telung masa suci (quru'); yen durung/wis mandheg haid telung wulan.",
+        "translation": "Pasal: Masa iddah ada dua jenis: ditinggal wafat suami dan karena cerai. Jika ditinggal wafat dalam keadaan hamil, iddahnya sampai melahirkan; jika tidak hamil, 4 bulan 10 hari. Jika karena cerai dalam keadaan hamil, sampai melahirkan; jika masih haid, 3 kali masa suci; jika belum atau sudah berhenti haid, 3 bulan."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Persusuan (Radha'ah), Nafkah & Pengasuhan Anak (Penutup Kitab Nikah)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (وإذا أرضعت المرأة بلبنها ولداً صار الرضيع ولدها بشرطين أحدهما أن يكون له دون الحولين والثاني أن ترضعه خمس رضعات متفرقات)",
+        "makna_gandul": "Utawi iki iku fashl: Lamun wong wadon nyusoni bayi nganggo banyu susune, bayi mau dadi anak susuane kelawan rong syarat: umure bayi durung genep rong taun, lan disusoni ping lima kanthi kapisah-pisah nganti wareg.",
+        "translation": "Pasal: Apabila seorang wanita menyusui seorang bayi dengan air susunya, bayi tersebut menjadi anak susuannya dengan dua syarat: usia bayi belum genap dua tahun, dan disusui sebanyak lima kali susuan terpisah yang mengenyangkan."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (وإذا فارق الرجل زوجته وله منها ولد فهي أحق بحضانته إلى سبع سنين ثم يخير بين أبويه فأيهما اختار سلم إليه)",
+        "makna_gandul": "Lan lamun wong lanang pegatan karo bojone tur duwe anak, mongko ibu luwih duwe hak ngasuh (hadhanah) nganti anak umur pitung taun (mumayyiz), banjur anak dikon milih melu bapak utawa ibune.",
+        "translation": "Apabila suami istri bercerai dan memiliki anak, maka ibu lebih berhak mengasuh (hadhanah) hingga anak berusia tujuh tahun (mumayyiz), setelah itu anak diberi kebebasan memilih ikut ayah atau ibunya."
+      }
+    ]
+  }
+]
