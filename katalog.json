@@ -58,5 +58,25 @@
     "id": "sembelihan",
     "kitab_title": "Kitab Shaid, Qurban & Aqiqah",
     "file": "sembelihan.json"
+  },
+  {
+    "id": "lomba",
+    "kitab_title": "Kitab Sabq & Ramyu (Perlombaan)",
+    "file": "lomba.json"
+  },
+  {
+    "id": "sumpah",
+    "kitab_title": "Kitab Aiman & Nudzur (Sumpah)",
+    "file": "sumpah.json"
+  },
+  {
+    "id": "peradilan",
+    "kitab_title": "Kitab Aqdiyah & Syahadat",
+    "file": "peradilan.json"
+  },
+  {
+    "id": "budak",
+    "kitab_title": "Kitab 'Itq (Memerdekakan Budak)",
+    "file": "budak.json"
   }
 ]
