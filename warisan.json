@@ -1,0 +1,64 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamil Faraidh (Daftar Ahli Waris)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام الفرائض والوصايا (الوارثون من الرجال عشرة الابن وابن الابن وإن سفل والأب والجد وإن علا والأخ وابن الأخ وإن تراخى والعم وابن العم وإن تباعدا والزوج والمولى المعتق)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum waris lan wasiat. Ahli waris saking lanang iku sepuluh: anak lanang, putu lanang terus mudhun, bapak, mbah kakung terus munggah, sedulur lanang, ponakan lanang, paman, sepupu lanang, bojo lanang, lan bendara kang merdekakake budak.",
+        "translation": "Kitab Hukum-Hukum Waris dan Wasiat. Ahli waris dari pihak laki-laki ada sepuluh: anak laki-laki, cucu laki-laki dari anak laki-laki ke bawah, ayah, kakek ke atas, saudara laki-laki, keponakan laki-laki, paman, sepupu laki-laki, suami, dan tuan yang memerdekakan budak."
+      },
+      {
+        "id": 2,
+        "arabic": "(والوارثات من النساء سبع البنت وبنت الابن والأم والجدة والأخت والزوجة والمولاة المعتقة، ومن لا يسقط بحال خمسة الزوجان والأبوان وولد الصلب)",
+        "makna_gandul": "Lan ahli waris saking wadon iku pitu: anak wadon, putu wadon saking anak lanang, ibu, mbah putri, sedulur wadon, bojo wadon, lan bendara wadon kang merdekakake. Lan wong lima kang ora tau kegugurake warisane yaiku: bojo lanang/wadon, bapak, ibu, lan anak kandung.",
+        "translation": "Ahli waris dari pihak perempuan ada tujuh: anak perempuan, cucu perempuan dari anak laki-laki, ibu, nenek, saudara perempuan, istri, dan nyonya yang memerdekakan budak. Lima pihak yang tidak pernah gugur hak warisnya adalah: suami, istri, ayah, ibu, dan anak kandung."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Penghalang Waris & Bagian Pasti (Furudhul Muqaddarah)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(ومن لا يرث بحال سبعة العبد والمدبر وأم الولد والمكاتب والقاتل والمرتد وأهل ملتين)",
+        "makna_gandul": "Lan wong kang ora oleh warisan babar pisan yaiku: budak (sarta macem-maceme), wong kang mateni pewaris, wong murtad, lan wong kang beda agama (kafir karo muslim).",
+        "translation": "Pihak yang tidak mendapatkan warisan sama sekali adalah: hamba sahaya (segala jenisnya), pembunuh pewaris, orang murtad, dan orang yang berbeda agama."
+      },
+      {
+        "id": 2,
+        "arabic": "(والفروض المذكورة في كتاب الله تعالى ستة النصف والربع والثمن والثلثان والثلث والسدس)",
+        "makna_gandul": "Lan bagian-bagian waris kang wis ditentokake ing Al-Qur'an iku enem: setengah (1/2), seperempat (1/4), seperdelapan (1/8), rong pertelu (2/3), sepertelu (1/3), lan seperenem (1/6).",
+        "translation": "Bagian-bagian pasti (furudhul muqaddarah) yang disebutkan dalam Al-Qur'an ada enam: setengah (1/2), seperempat (1/4), seperdelapan (1/8), dua pertiga (2/3), sepertiga (1/3), dan seperenam (1/6)."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Rincian Penerima Bagian Pasti & Ashabah",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فالنصف فرض خمسة البنت وبنت الابن والأخت من الأب والأم والأخت من الأب والزوج إذا لم يكن معه ولد، والربع فرض اثنين الزوج مع الولد أو ولد الابن وهو للزوجة والزوجات مع عدم الولد، والثمن فرض الزوجة والزوجات مع الولد أو ولد الابن)",
+        "makna_gandul": "Bagian 1/2 kanggo wong lima: anak wadon tunggal, putu wadon tunggal, sedulur wadon kandung tunggal, sedulur wadon sebapak tunggal, lan suami yen ora ana anak. Bagian 1/4 kanggo suami yen ana anak, lan istri yen ora ana anak. Bagian 1/8 kanggo istri yen ana anak.",
+        "translation": "Bagian 1/2 diberikan kepada 5 pihak (jika sendirian): anak perempuan, cucu perempuan, saudari kandung, saudari seayah, dan suami bila tidak ada anak. Bagian 1/4 untuk suami bila ada anak, dan istri bila tidak ada anak. Bagian 1/8 untuk istri bila pewaris memiliki anak atau cucu dari anak laki-laki."
+      },
+      {
+        "id": 2,
+        "arabic": "(وأقرب العصبات الابن ثم ابنه ثم الأب ثم أبوه ثم الأخ للأب والأم ثم الأخ للأب ثم ابن الأخ للأب والأم ثم ابن الأخ للأب ثم العم على هذا الترتيب)",
+        "makna_gandul": "Lan urutan ashabah (penerima sisa warisan) kang paling cedhak yaiku: anak lanang, putu lanang, bapak, mbah kakung, sedulur lanang kandung, sedulur lanang sebapak, ponakan lanang, banjur paman miturut urutan mau.",
+        "translation": "Urutan ashabah (penerima sisa harta waris) terdekat adalah: anak laki-laki, cucu laki-laki, ayah, kakek, saudara laki-laki kandung, saudara laki-laki seayah, keponakan laki-laki kandung, keponakan laki-laki seayah, lalu paman sesuai urutan tersebut."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Wasiat (Penutup Kitab Faraidh)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): في الوصايا (وتجوز الوصية بالمعلوم والمجهول والموجود والمعدوم وهي من الثلث فإن زاد وقف على إجازة الورثة، ولا تجوز الوصية لوارث إلا أن يجيزها باقي الورثة)",
+        "makna_gandul": "Utawi iki iku fashl ing dalem nerangake wasiat. Wasiat iku wenang maksimal sepertelu (1/3) saking harta peninggalan; lamun luwih saking sepertelu mongko gumantung izine ahli waris. Lan ora wenang wasiat maring ahli waris kejaba diizini dening ahli waris liyane.",
+        "translation": "Pasal: Tentang Wasiat. Wasiat diperbolehkan maksimal sepertiga (1/3) dari total harta peninggalan; jika melebihi sepertiga maka bergantung pada persetujuan ahli waris. Tidak sah berwasiat kepada salah satu ahli waris kecuali disetujui oleh seluruh ahli waris lainnya."
+      }
+    ]
+  }
+]
