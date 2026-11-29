@@ -1,0 +1,35 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamil Jihad (Syarat Wajib Jihad)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام الجهاد (وشرائط وجوب الجهاد سبع خصال الإسلام والبلوغ والعقل والحرية والذكورية والصحة والطاقة على القتال)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum jihad. Lan utawi piro-piro syarate wajibe jihad iku pitu perkara: Islam, baligh, duwe akal, merdeka, lanang, sehat, lan mampu perang (duwe tenaga lan sangu).",
+        "translation": "Kitab Hukum-Hukum Jihad. Syarat wajib jihad ada tujuh perkara: Islam, baligh, berakal, merdeka, laki-laki, sehat, dan mampu berperang (fisik maupun perbekalan)."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Pembagian Harta Rampasan (Ghanimah & Fai')",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (وتقسم الغنيمة على خمسة أخماس فيعطى أربعة أخماسها لمن شهد الوقعة للفارس ثلاثة أسهم وللراجل سهم... ويقسم الخمس على خمسة أسهم سهم لرسول الله يصرف بعده للمصالح، وسهم لذوي القربى وهم بنو هاشم وبنو المطلب، وسهم لليتامى، وسهم للمساكين، وسهم لأبناء السبيل)",
+        "makna_gandul": "Utawi iki iku fashl: Harta ghanimah dibagi lima: papat perlima (80%) keduwe pasukan kang melu perang (pasukan jaran oleh telung bagian, pasukan mlaku sak bagian). Seperlima (20%) dibagi lima: kanggo kemaslahatan umum, kerabat Nabi (Bani Hasyim & Muththalib), anak yatim, wong miskin, lan ibnu sabil.",
+        "translation": "Pasal: Harta rampasan perang (ghanimah) dibagi menjadi lima bagian: 4/5 (80%) untuk pasukan yang ikut bertempur (pasukan berkuda 3 bagian, pasukan jalan kaki 1 bagian). Sedangkan 1/5 (20%) dibagi lima untuk: kemaslahatan umum, kerabat Nabi (Bani Hasyim & Muththalib), anak yatim, orang miskin, dan ibnu sabil."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Hukum Jizyah (Penutup Kitab Jihad)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (وشرائط وجوب الجزية خمس خصال البلوغ والعقل والحرية والذكورية وأن يكون من أهل الكتاب أو ممن له شبهة كتاب، وأقل الجزية دينار في كل حول ويؤخذ من المتوسط ديناران ومن الموسر أربعة دنانير)",
+        "makna_gandul": "Utawi iki iku fashl: Syarate wajibe jizyah (pajak perlindungan keduwe warga non-muslim ing negara Islam) iku lima: baligh, berakal, merdeka, lanang, lan saking ahli kitab. Paling sithik sak dinar saben taun, kang sedheng rong dinar, lan kang sugih papat dinar.",
+        "translation": "Pasal: Syarat wajib jizyah (pajak jaminan keamanan bagi warga non-muslim) ada lima: baligh, berakal, merdeka, laki-laki, dan termasuk Ahli Kitab. Kadar minimalnya 1 dinar per tahun, golongan menengah 2 dinar, dan golongan kaya 4 dinar."
+      }
+    ]
+  }
+]
