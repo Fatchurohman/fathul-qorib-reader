@@ -38,5 +38,25 @@
     "id": "nikah",
     "kitab_title": "Kitab Nikah",
     "file": "nikah.json"
+  },
+  {
+    "id": "jinayat",
+    "kitab_title": "Kitab Jinayat",
+    "file": "jinayat.json"
+  },
+  {
+    "id": "hudud",
+    "kitab_title": "Kitab Hudud",
+    "file": "hudud.json"
+  },
+  {
+    "id": "jihad",
+    "kitab_title": "Kitab Jihad",
+    "file": "jihad.json"
+  },
+  {
+    "id": "sembelihan",
+    "kitab_title": "Kitab Shaid, Qurban & Aqiqah",
+    "file": "sembelihan.json"
   }
 ]
