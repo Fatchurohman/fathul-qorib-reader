@@ -1,0 +1,52 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamish Shaid wadz Dzabaih (Tata Cara Menyembelih)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام الصيد والذبائح (ما قدر على ذكاته فذكاته في حلقه ولبته، وما لم يقدر على ذكاته فذكاته عقره حيث قدر عليه، وكمال الذكاة أربعة أشياء قطع الحلقوم والمريء والودجين، والمجزئ منها شيئان قطع الحلقوم والمريء)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum buruan lan sembelihan. Kewan kang bisa dicekel disembelih ing gulune (tenggorokan/pangkal gulu). Kewan liar kang ora bisa dicekel cukup dilukai ing bagian endi wae kang mateni. Sempurnane nyembelih iku ngethok papat saluran (napas, panganan, lan rong urat gulu); kang wajib cukup loro yaiku saluran napas (hulqum) lan saluran panganan (mari').",
+        "translation": "Kitab Hukum-Hukum Berburu dan Menyembelih. Hewan yang dapat dikuasai disembelih di leher atau pangkal lehernya; sedangkan hewan liar yang tidak dapat dikuasai cukup dilukai di bagian mana saja yang mematikannya. Kesempurnaan sembelihan adalah memutus 4 saluran (napas, makanan, dan 2 urat leher), sedangkan yang wajib minimal 2 yaitu saluran napas (hulqum) dan saluran makanan (mari')."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Makanan Halal & Haram (Ath'imah)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (وكل حيوان استطابته العرب فهو حلال إلا ما ورد الشرع بتحريمه، وكل حيوان استخبثته العرب فهو حرام إلا ما ورد الشرع بإباحته، ويحرم من السباع ما له ناب قوي يعدو به، ويحرم من الطيور ما له مخلب قوي يجرح به، ويحل للمضطر في المخمصة أن يأكل من الميتة المحرمة ما يسد به رمقه)",
+        "makna_gandul": "Utawi iki iku fashl: Saben kewan kang dianggep apik/enak iku halal kejaba kang diharamake syarak, lan kang dianggep njijiki iku haram. Haram kewan buas kang duwe taring kuwat lan manuk kang duwe cakar landhep kanggo nyamber. Lan halal keduwe wong kepepet keluwen mangan bathang sak cukupe kanggo nyambung urip.",
+        "translation": "Pasal: Setiap hewan yang dianggap baik (thayyib) hukumnya halal kecuali yang diharamkan syarak, dan yang menjijikkan hukumnya haram. Haram memakan binatang buas bertaring kuat dan burung bercakar tajam pemangsa. Dalam kondisi darurat kelaparan, halal memakan bangkai sekadar untuk mempertahankan nyawa."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Hukum Qurban (Udhhiyah)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والأضحية سنة مؤكدة، ويجزئ فيها الجذع من الضأن والثني من المعز والثني من الإبل والثني من البقر، وتجزئ البدنة عن سبعة والبقرة عن سبعة والشاة عن واحد)",
+        "makna_gandul": "Utawi iki iku fashl: Qurban iku sunnah muakkad. Cukup nganggo domba umur setahun, wedhus kacang umur rong taun, sapi umur rong taun, lan unta umur limang taun. Unta lan sapi cukup kanggo wong pitu, dene wedhus kanggo wong siji.",
+        "translation": "Pasal: Berkurban hukumnya sunnah muakkad. Hewan yang sah adalah domba umur 1 tahun, kambing kacang umur 2 tahun, sapi umur 2 tahun, dan unta umur 5 tahun. Seekor unta atau sapi mencukupi untuk 7 orang, sedangkan seekor kambing untuk 1 orang."
+      },
+      {
+        "id": 2,
+        "arabic": "(وأربع لا تجزئ في الضحايا العوراء البين عورها والعرجاء البين عرجها والمريضة البين مرضها والعجفاء التي ذهب مخها من الهزال، ووقت الذبح من وقت صلاة العيد إلى غروب الشمس من آخر أيام التشريق)",
+        "makna_gandul": "Lan papat cacat kang ora sah kanggo qurban: picek kang jelas, pincang kang jelas, lara kang jelas, lan kuru banget nganti entek sumsume. Wektu nyembelih wiwit wektu sholat Idul Adha nganti surupe srengenge ing dina pungkasan Tasyriq (13 Dzulhijjah).",
+        "translation": "Empat cacat yang membuat hewan tidak sah untuk kurban: buta sebelah yang jelas, pincang yang jelas, sakit yang jelas, dan sangat kurus hingga hilang sumsumnya. Waktu penyembelihan mulai dari waktu sholat Idul Adha hingga matahari terbenam pada hari terakhir Tasyriq (13 Dzulhijjah)."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Hukum Aqiqah (Penutup Kitab Dzabaih)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والعقيقة مستحبة وهي الذبيحة عن المولود يوم سابعه ويذبح عن الغلام شاتان وعن الجارية شاة، ويطعم الفقراء والمساكين ولا يكسر عظمها)",
+        "makna_gandul": "Utawi iki iku fashl: Aqiqah iku sunnah, yaiku nyembelih kewan kanggo bayi kang lair ing dina kaping pitu: kanggo bayi lanang wedhus loro lan kanggo bayi wadon wedhus siji. Daginge dimasak lan diparingake maring fakir miskin, lan disunnahake ora mecah balunge.",
+        "translation": "Pasal: Aqiqah hukumnya sunnah, yaitu menyembelih hewan untuk bayi yang baru lahir pada hari ketujuh: 2 ekor kambing untuk bayi laki-laki dan 1 ekor kambing untuk bayi perempuan. Dagingnya dibagikan kepada fakir miskin (disunnahkan sudah dimasak) dan disunnahkan tidak memecahkan tulangnya."
+      }
+    ]
+  }
+]
