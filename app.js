@@ -1,5 +1,8 @@
-let allChapters = [];
-let currentChapterIndex = 0;
+let katalog = [];
+let loadedKitabs = {}; // Menyimpan data kitab yang sudah diunduh agar tidak fetch ulang
+let activeKitabId = null;
+let activeFashlIndex = 0;
+
 let showGandul = true;
 let showTranslation = true;
 let arabicFontSize = parseFloat(localStorage.getItem("fq_fontSize")) || 1.75;
@@ -9,44 +12,40 @@ document.addEventListener("DOMContentLoaded", async () => {
   const chapterListEl = document.getElementById("chapter-list");
   const searchInput = document.getElementById("search-chapter");
 
-  if (!container || !chapterListEl) {
-    console.error("Elemen utama DOM ora ditemokake.");
-    return;
-  }
+  if (!container || !chapterListEl) return;
 
   applySavedPreferences();
   setupToolbar();
 
   try {
-    const response = await fetch("data.json");
-    if (!response.ok) {
-      throw new Error(`Gagal ngedum data: ${response.statusText}`);
+    const response = await fetch("katalog.json", { cache: "no-store" });
+    if (!response.ok) throw new Error(`Gagal memuat katalog.json (${response.status})`);
+
+    katalog = await response.json();
+    renderKatalogSidebar(katalog, chapterListEl);
+
+    // Buka kitab & fasal terakhir yang dibaca (atau yang pertama)
+    const savedKitab = localStorage.getItem("fq_lastKitab") || katalog[0]?.id;
+    const savedFashl = parseInt(localStorage.getItem("fq_lastFashl")) || 0;
+
+    const targetKitab = katalog.find((k) => k.id === savedKitab) || katalog[0];
+    if (targetKitab) {
+      await openKitabAccordion(targetKitab.id, true, savedFashl);
     }
 
-    const data = await response.json();
-    allChapters = Array.isArray(data) ? data : [data];
-
-    renderSidebar(allChapters, chapterListEl);
-
-    const savedIndex = parseInt(localStorage.getItem("fq_lastChapter")) || 0;
-    const startIndex = savedIndex < allChapters.length ? savedIndex : 0;
-    if (allChapters.length > 0) {
-      selectChapter(startIndex);
-    }
-
+    // Pencarian kitab & fasal di sidebar
     if (searchInput) {
       searchInput.addEventListener("input", (e) => {
         const keyword = e.target.value.toLowerCase();
-        const items = chapterListEl.querySelectorAll("li");
-        items.forEach((li) => {
+        document.querySelectorAll(".fashl-sublist li").forEach((li) => {
           const match = li.textContent.toLowerCase().includes(keyword);
           li.style.display = match ? "block" : "none";
         });
       });
     }
   } catch (error) {
-    console.error("Error ngakses utawa parsing data.json:", error);
-    container.innerHTML = `<p class="error-msg">Nyuwun pangapunten, data.json gagal dimuat. Pastikan dijalankan lewat server lokal / GitHub Pages.</p>`;
+    console.error("Error:", error);
+    container.innerHTML = `<p class="error-msg">Gagal memuat katalog kitab: ${escapeHTML(error.message)}</p>`;
   }
 });
 
@@ -76,17 +75,13 @@ function setupToolbar() {
   btnGandul?.addEventListener("click", () => {
     showGandul = !showGandul;
     btnGandul.classList.toggle("active", showGandul);
-    document.querySelectorAll(".makna-gandul").forEach((el) => {
-      el.classList.toggle("hidden", !showGandul);
-    });
+    document.querySelectorAll(".makna-gandul").forEach((el) => el.classList.toggle("hidden", !showGandul));
   });
 
   btnTrans?.addEventListener("click", () => {
     showTranslation = !showTranslation;
     btnTrans.classList.toggle("active", showTranslation);
-    document.querySelectorAll(".translation").forEach((el) => {
-      el.classList.toggle("hidden", !showTranslation);
-    });
+    document.querySelectorAll(".translation").forEach((el) => el.classList.toggle("hidden", !showTranslation));
   });
 
   btnFontInc?.addEventListener("click", () => {
@@ -105,52 +100,106 @@ function setupToolbar() {
     }
   });
 
-  // Kontrol Modal Panduan Makna Gandul
+  // Modal Panduan Makna Gandul
   const btnGuide = document.getElementById("btn-guide");
   const guideModal = document.getElementById("guide-modal");
   const btnCloseGuide = document.getElementById("btn-close-guide");
-
   const closeModal = () => guideModal?.classList.add("hidden");
 
-  btnGuide?.addEventListener("click", () => {
-    guideModal?.classList.remove("hidden");
-  });
-
+  btnGuide?.addEventListener("click", () => guideModal?.classList.remove("hidden"));
   btnCloseGuide?.addEventListener("click", closeModal);
-
   guideModal?.addEventListener("click", (e) => {
     if (e.target === guideModal) closeModal();
   });
-
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && guideModal && !guideModal.classList.contains("hidden")) {
-      closeModal();
-    }
+    if (e.key === "Escape" && guideModal && !guideModal.classList.contains("hidden")) closeModal();
   });
 }
 
-function renderSidebar(chapters, listEl) {
+function renderKatalogSidebar(katalogList, listEl) {
   listEl.innerHTML = "";
-  chapters.forEach((chap, index) => {
-    const title = chap.fashl_title ?? `Bab ${index + 1}`;
+  katalogList.forEach((kitab) => {
     const li = document.createElement("li");
-    li.textContent = `${index + 1}. ${title}`;
-    li.dataset.index = index;
-    li.addEventListener("click", () => selectChapter(index));
+    li.className = "kitab-accordion";
+    li.id = `accordion-${kitab.id}`;
+
+    li.innerHTML = `
+      <button class="kitab-header-btn" onclick="openKitabAccordion('${kitab.id}', false)">
+        <span>📚 ${escapeHTML(kitab.kitab_title)}</span>
+        <span class="kitab-arrow">▶</span>
+      </button>
+      <ul class="fashl-sublist hidden" id="sublist-${kitab.id}"></ul>
+    `;
     listEl.appendChild(li);
   });
 }
 
-function selectChapter(index) {
-  currentChapterIndex = index;
-  localStorage.setItem("fq_lastChapter", index);
+async function openKitabAccordion(kitabId, autoSelectFashl = false, fashlIndexToOpen = 0) {
+  const accEl = document.getElementById(`accordion-${kitabId}`);
+  const sublistEl = document.getElementById(`sublist-${kitabId}`);
+  const kitabInfo = katalog.find((k) => k.id === kitabId);
+  if (!accEl || !sublistEl || !kitabInfo) return;
 
-  document.querySelectorAll("#chapter-list li").forEach((el) => {
-    el.classList.toggle("active", parseInt(el.dataset.index) === index);
+  const isAlreadyOpen = accEl.classList.contains("open");
+  if (isAlreadyOpen && !autoSelectFashl) {
+    accEl.classList.remove("open");
+    sublistEl.classList.add("hidden");
+    return;
+  }
+
+  accEl.classList.add("open");
+  sublistEl.classList.remove("hidden");
+
+  // Lazy load file JSON kitab jika belum pernah dimuat
+  if (!loadedKitabs[kitabId]) {
+    sublistEl.innerHTML = `<div class="sublist-loading">Memuat daftar fasal...</div>`;
+    try {
+      const res = await fetch(kitabInfo.file, { cache: "no-store" });
+      if (!res.ok) throw new Error(`File ${kitabInfo.file} tidak ditemukan`);
+      const chapters = await res.json();
+      loadedKitabs[kitabId] = Array.isArray(chapters) ? chapters : [chapters];
+      renderFashlSublist(kitabId, loadedKitabs[kitabId], sublistEl);
+    } catch (err) {
+      sublistEl.innerHTML = `<div class="sublist-loading" style="color:#ff7b72;">Gagal: ${escapeHTML(err.message)}</div>`;
+      return;
+    }
+  }
+
+  if (autoSelectFashl) {
+    const chapters = loadedKitabs[kitabId];
+    const safeIndex = fashlIndexToOpen < chapters.length ? fashlIndexToOpen : 0;
+    selectFashl(kitabId, safeIndex);
+  }
+}
+
+function renderFashlSublist(kitabId, chapters, sublistEl) {
+  sublistEl.innerHTML = "";
+  chapters.forEach((chap, idx) => {
+    const li = document.createElement("li");
+    li.textContent = `${idx + 1}. ${chap.fashl_title ?? `Fashl ${idx + 1}`}`;
+    li.dataset.kitab = kitabId;
+    li.dataset.index = idx;
+    li.addEventListener("click", () => selectFashl(kitabId, idx));
+    sublistEl.appendChild(li);
+  });
+}
+
+function selectFashl(kitabId, fashlIndex) {
+  const chapters = loadedKitabs[kitabId];
+  if (!chapters || !chapters[fashlIndex]) return;
+
+  activeKitabId = kitabId;
+  activeFashlIndex = fashlIndex;
+  localStorage.setItem("fq_lastKitab", kitabId);
+  localStorage.setItem("fq_lastFashl", fashlIndex);
+
+  document.querySelectorAll(".fashl-sublist li").forEach((el) => {
+    const isActive = el.dataset.kitab === kitabId && parseInt(el.dataset.index) === fashlIndex;
+    el.classList.toggle("active", isActive);
   });
 
   const container = document.getElementById("reader-container");
-  renderFathulQorib(allChapters[index], container);
+  renderFathulQorib(chapters[fashlIndex], container);
   renderChapterNav();
 
   container.scrollIntoView({ behavior: "smooth", block: "start" });
@@ -189,14 +238,15 @@ function renderFathulQorib(chapterData, container) {
 
 function renderChapterNav() {
   const navEl = document.getElementById("chapter-nav");
+  const chapters = loadedKitabs[activeKitabId] || [];
   if (!navEl) return;
 
-  const prevDisabled = currentChapterIndex === 0 ? "disabled" : "";
-  const nextDisabled = currentChapterIndex === allChapters.length - 1 ? "disabled" : "";
+  const prevDisabled = activeFashlIndex === 0 ? "disabled" : "";
+  const nextDisabled = activeFashlIndex >= chapters.length - 1 ? "disabled" : "";
 
   navEl.innerHTML = `
-    <button class="nav-btn" ${prevDisabled} onclick="selectChapter(${currentChapterIndex - 1})">⬅️ Bab Sebelumnya</button>
-    <button class="nav-btn" ${nextDisabled} onclick="selectChapter(${currentChapterIndex + 1})">Bab Selanjutnya ➡️</button>
+    <button class="nav-btn" ${prevDisabled} onclick="selectFashl('${activeKitabId}', ${activeFashlIndex - 1})">⬅️ Fashl Sebelumnya</button>
+    <button class="nav-btn" ${nextDisabled} onclick="selectFashl('${activeKitabId}', ${activeFashlIndex + 1})">Fashl Selanjutnya ➡️</button>
   `;
 }
 
@@ -206,7 +256,7 @@ function formatMatan(text) {
 }
 
 function copyCardText(itemIndex, btnEl) {
-  const item = allChapters[currentChapterIndex]?.content_items[itemIndex];
+  const item = loadedKitabs[activeKitabId]?.[activeFashlIndex]?.content_items[itemIndex];
   if (!item) return;
 
   const textToCopy = `${item.arabic}\n\nMakna Gandul:\n${item.makna_gandul}\n\nTerjemahan:\n${item.translation}\n\n— Fathul Qorib Reader`;
