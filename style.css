@@ -504,3 +504,78 @@ body {
     }
     .sidebar ul { max-height: 220px; }
 }
+/* Sidebar Akordeon Per Kitab */
+.sidebar ul#chapter-list > li.kitab-accordion {
+    padding: 0;
+    margin-bottom: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    overflow: hidden;
+    background: var(--bg-subcard);
+}
+
+.sidebar ul#chapter-list > li.kitab-accordion:hover {
+    background: var(--bg-subcard);
+    border-left: 1px solid var(--border-color);
+}
+
+.kitab-header-btn {
+    width: 100%;
+    text-align: left;
+    background: transparent;
+    border: none;
+    color: var(--accent-gold);
+    padding: 11px 14px;
+    font-size: 0.95rem;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: background 0.2s;
+}
+
+.kitab-header-btn:hover {
+    background: var(--bg-gandul);
+}
+
+.kitab-arrow {
+    font-size: 0.75rem;
+    transition: transform 0.25s ease;
+}
+
+.kitab-accordion.open .kitab-arrow {
+    transform: rotate(90deg);
+}
+
+.fashl-sublist {
+    list-style: none;
+    background: var(--bg-card);
+    border-top: 1px solid var(--border-color);
+    padding: 6px;
+}
+
+.fashl-sublist li {
+    padding: 8px 10px;
+    font-size: 0.88rem;
+    color: var(--text-muted);
+    border-radius: 6px;
+    cursor: pointer;
+    margin-bottom: 2px;
+}
+
+.fashl-sublist li:hover,
+.fashl-sublist li.active {
+    background: var(--bg-gandul);
+    color: var(--accent-gold);
+    border-left: 3px solid var(--accent-gold);
+    font-weight: 600;
+}
+
+.sublist-loading {
+    font-size: 0.82rem;
+    color: var(--text-muted);
+    padding: 8px 10px;
+    font-style: italic;
+}
+
