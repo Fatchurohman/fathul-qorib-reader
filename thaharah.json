@@ -12,7 +12,8 @@
         "id": 2,
         "arabic": "(المياه التي يجوز) أي يصح (التطهير بها سبع مياه ماء السماء) أي النازل منها وهو المطر (وماء البحر) أي الملح (وماء النهر) أي الحلو (وماء البئر وماء العين وماء الثلج وماء البرد)",
         "makna_gandul": "Lan utawi piro-piro banyu kang wenang opo amrih suci kelawan banyu iku pitu maceme: banyu langit (yaiku banyu udan), banyu segara (banyu asin), banyu bengawan (banyu legi), banyu sumur, banyu sumber, banyu salju, lan banyu es.",
-        "translation": "Air-air yang boleh digunakan untuk bersuci ada tujuh macam: air langit (air hujan), air laut (asin), air sungai (tawar), air sumur, air mata air, air salju, dan air es."
+        "translation": "Air-air yang boleh digunakan untuk bersuci ada tujuh macam: air langit (air hujan), air laut (asin), air sungai (tawar), air sumur, air mata air, air salju, dan air es.",
+        "faidah": "Ketujuh macam air ini pada asalnya merupakan air mutlak. Air laut tetap suci mensucikan meskipun asin, begitu pula air sumur atau mata air yang berubah warna/baunya karena diam terlalu lama atau bercampur lumut dan tanah alami."
       },
       {
         "id": 3,
@@ -24,13 +25,15 @@
         "id": 4,
         "arabic": "(و) الثاني (طاهر مطهر مكروه استعماله) في البدن لا في الثوب (وهو الماء المشمس) أي المسخن بتأثير الشمس فيه...",
         "makna_gandul": "Lan utawi kaping pindo iku banyu suci tur mensucikan nanging makruh dipake ing badan ora ing pakean, yaiku banyu musyammas (banyu kang panas amarga kesorot srengenge)...",
-        "translation": "Kedua, air suci mensucikan tapi makruh penggunaannya pada badan (bukan pada pakaian), yaitu air musyammas (air yang dipanaskan oleh terik matahari)."
+        "translation": "Kedua, air suci mensucikan tapi makruh penggunaannya pada badan (bukan pada pakaian), yaitu air musyammas (air yang dipanaskan oleh terik matahari).",
+        "faidah": "Dalam Hasyiyah Al-Bajuri dijelaskan bahwa air musyammas hanya makruh jika memenuhi 3 syarat: berada di negeri beriklim sangat panas, ditempatkan pada wadah logam selain emas/perak (seperti besi atau tembaga), dan dipakai saat masih panas."
       },
       {
         "id": 5,
         "arabic": "(و) القسم الثالث (طاهر) في نفسه (غير مطهر) لغيره (وهو الماء المستعمل) في رفع حدث أو إزالة نجس...",
         "makna_gandul": "Lan utawi kaping telu iku banyu suci ing dalem zat e nanging ora bisa mensucikan liyane, yaiku banyu musta'mal (banyu tilas wudhu utawa adus) ing dalem ngilangake hadats utawa najis...",
-        "translation": "Ketiga, air yang suci pada zatnya tapi tidak mensucikan yang lain, yaitu air musta'mal (bekas dipakai untuk mengangkat hadats atau menghilangkan najis)."
+        "translation": "Ketiga, air yang suci pada zatnya tapi tidak mensucikan yang lain, yaitu air musta'mal (bekas dipakai untuk mengangkat hadats atau menghilangkan najis).",
+        "faidah": "Air baru dihukumi musta'mal jika jumlahnya kurang dari 2 qullah, sudah terpisah dari anggota badan, dan bekas basuhan wajib (basuhan pertama). Air bekas basuhan sunnah (ke-2 dan ke-3) tidak menjadi musta'mal."
       },
       {
         "id": 6,
@@ -42,7 +45,8 @@
         "id": 7,
         "arabic": "(والقلتان خمسمائة رطل بغدادي تقريباً في الأصح)... وترك المصنف قسماً خامساً وهو الماء المطهر الحرام كالوضوء بماء مغصوب",
         "makna_gandul": "Lan utawi ukuran rong qullah iku limang atus rithil Baghdad kira-kira... Lan ninggal sopo mushannif ing bagean kaping lima, yaiku banyu suci mensucikan nanging haram dipake kayata wudhu kelawan banyu gaspan.",
-        "translation": "Ukuran dua qullah adalah lima ratus rithil Baghdad secara perkiraan menurut qoul ashah... Dan mushannif tidak menyebutkan bagian kelima, yaitu air suci mensucikan yang haram digunakan seperti wudhu dengan air hasil ghasab."
+        "translation": "Ukuran dua qullah adalah lima ratus rithil Baghdad secara perkiraan menurut qoul ashah... Dan mushannif tidak menyebutkan bagian kelima, yaitu air suci mensucikan yang haram digunakan seperti wudhu dengan air hasil ghasab.",
+        "faidah": "Konversi 2 qullah menurut mayoritas ulama kontemporer adalah sekitar 216 liter, atau setara bak mandi berbentuk kubus dengan ukuran panjang, lebar, dan tinggi masing-masing ±60 cm."
       }
     ]
   },
@@ -53,13 +57,15 @@
         "id": 1,
         "arabic": "(فصل): في ذكر شيء من الأعيان المتنجسة وما يطهر منها بالدباغ وما لا يطهر (وجلود الميتة) كلها (تطهر بالدباغ) سواء في ذلك ميتة مأكول اللحم وغيره (إلا جلد الكلب والخنزير وما تولد منهما أو من أحدهما)",
         "makna_gandul": "Utawi iki iku fashl ing dalem nerangake piro-piro barang najis lan barang kang suci kelawan disamak. Lan utawi piro-piro kulite bathang sekabehane iku dadi suci opo kulit kelawan disamak, kejaba kulite asu lan celeng lan hewan kang lair saking karone utawa salah sijine.",
-        "translation": "Pasal: Menerangkan benda-benda najis dan yang menjadi suci dengan disamak. Semua kulit bangkai menjadi suci dengan disamak (baik hewan yang halal dimakan maupun tidak), kecuali kulit anjing, babi, dan hewan yang lahir dari keduanya atau salah satunya."
+        "translation": "Pasal: Menerangkan benda-benda najis dan yang menjadi suci dengan disamak. Semua kulit bangkai menjadi suci dengan disamak (baik hewan yang halal dimakan maupun tidak), kecuali kulit anjing, babi, dan hewan yang lahir dari keduanya atau salah satunya.",
+        "faidah": "Proses menyamak (dibagh) dilakukan menggunakan bahan yang bersifat tajam/kelat (seperti tawas atau daun akasia) untuk menghilangkan lendir dan bau busuk. Setelah disamak, kulit wajib dibasuh dengan air karena statusnya seperti pakaian yang terkena najis."
       },
       {
         "id": 2,
         "arabic": "(وعظم الميتة وشعرها نجس إلا الآدمي) أي فإن عظمه وشعره طاهران (ولا يجوز استعمال أواني الذهب والفضة) لا لرجل ولا لامرأة (ويجوز استعمال غيرهما من الأواني) النفيسة كإناء ياقوت",
         "makna_gandul": "Lan utawi balunge bathang lan wulune bathang iku najis, kejaba anak Adam (menungsa). Lan ora wenang opo nganggo piro-piro wadah emas lan perak. Lan wenang opo nganggo liyane emas lan perak saking piro-piro wadah kang larang kayata wadah yaqut.",
-        "translation": "Tulang dan bulu bangkai hukumnya najis, kecuali milik manusia. Dan tidak boleh menggunakan wadah dari emas dan perak (baik bagi laki-laki maupun perempuan), namun boleh menggunakan wadah selain keduanya meskipun mahal seperti wadah permata yaqut."
+        "translation": "Tulang dan bulu bangkai hukumnya najis, kecuali milik manusia. Dan tidak boleh menggunakan wadah dari emas dan perak (baik bagi laki-laki maupun perempuan), namun boleh menggunakan wadah selain keduanya meskipun mahal seperti wadah permata yaqut.",
+        "faidah": "Keharaman memakai wadah emas dan perak berlaku bagi laki-laki maupun perempuan, baik untuk makan dan minum maupun sekadar disimpan sebagai pajangan (menurut pendapat mu'tamad dalam Al-Bajuri)."
       }
     ]
   },
@@ -70,13 +76,15 @@
         "id": 1,
         "arabic": "(فصل): في استعمال آلة السواك وهو من سنن الوضوء (والسواك مستحب في كل حال) ولا يكره تنزيهاً (إلا بعد الزوال للصائم) فرضاً كان الصوم أو نفلاً وتزول الكراهة بغروب الشمس",
         "makna_gandul": "Utawi iki iku fashl ing dalem nerangake nganggo piranti siwak. Lan utawi siwak iku disunnahake ing dalem saben-saben tingkah, kejaba ing sakwise lingsir srengenge keduwe wong kang pasa. Lan ilang opo makruhe kelawan surupe srengenge.",
-        "translation": "Pasal: Tentang menggunakan siwak. Bersiwak hukumnya sunnah dalam setiap keadaan, kecuali setelah tergelincirnya matahari (waktu Zuhur) bagi orang yang berpuasa (baik puasa wajib maupun sunnah), dan kemakruhan itu hilang saat matahari terbenam."
+        "translation": "Pasal: Tentang menggunakan siwak. Bersiwak hukumnya sunnah dalam setiap keadaan, kecuali setelah tergelincirnya matahari (waktu Zuhur) bagi orang yang berpuasa (baik puasa wajib maupun sunnah), dan kemakruhan itu hilang saat matahari terbenam.",
+        "faidah": "Menurut Imam Nawawi dalam al-Majmu', bersiwak setelah Zuhur bagi orang berpuasa tidak makruh secara mutlak; namun pendapat mu'tamad dalam mazhab Syafi'i tetap menghukuminya makruh tanzih agar bau khas mulut orang berpuasa tidak hilang."
       },
       {
         "id": 2,
         "arabic": "(وهو) أي السواك (في ثلاثة مواضع أشد استحباباً) من غيرها أحدها (عند تغير الفم من أزم) أي سكوت طويل (وغيره) كأكل ذي ريح كريه (وعند القيام من النوم وعند القيام إلى الصلاة) فرضاً كانت أو نفلاً",
         "makna_gandul": "Lan utawi siwak ing dalem telung panggonan iku luwih banget sunnahe: kaping pisan nalika owahe cangkem sebab meneng suwe utawa liyane, kaping pindo nalika tangi saking turu, lan kaping telu nalika arep ngadeg sholat.",
-        "translation": "Bersiwak sangat ditekankan kesunnahannya pada tiga keadaan: pertama ketika berubahnya bau mulut karena diam terlalu lama atau lainnya (seperti makan makanan berbau tajam), kedua ketika bangun tidur, dan ketiga ketika hendak mendirikan sholat."
+        "translation": "Bersiwak sangat ditekankan kesunnahannya pada tiga keadaan: pertama ketika berubahnya bau mulut karena diam terlalu lama atau lainnya (seperti makan makanan berbau tajam), kedua ketika bangun tidur, dan ketiga ketika hendak mendirikan sholat.",
+        "faidah": "Kesunnahan siwak dapat tercapai dengan menggunakan kayu arak, ranting, kain kasar, maupun sikat gigi yang suci. Tidak disunnahkan bersiwak menggunakan jari sendiri meskipun kasar."
       }
     ]
   },
@@ -87,7 +95,8 @@
         "id": 1,
         "arabic": "(فصل): في فروض الوضوء (وفروض الوضوء ستة أشياء) أحدها (النية) وحقيقتها شرعاً قصد الشيء مقترناً بفعله وتكون النية (عند غسل) أول جزء من (الوجه)",
         "makna_gandul": "Utawi iki iku fashl ing dalem nerangake piro-piro fardhune wudhu. Lan utawi piro-piro fardhune wudhu iku enem perkara. Utawi salah sijine iku niat, lan ono opo niat iku nalika mbasuh kawitane rai.",
-        "translation": "Pasal: Menerangkan fardhu-fardhu wudhu. Fardhu wudhu ada enam perkara. Pertama adalah niat, yang secara syarak artinya menyengaja sesuatu disertai perbuatannya, dan dilakukan saat membasuh bagian awal wajah."
+        "translation": "Pasal: Menerangkan fardhu-fardhu wudhu. Fardhu wudhu ada enam perkara. Pertama adalah niat, yang secara syarak artinya menyengaja sesuatu disertai perbuatannya, dan dilakukan saat membasuh bagian awal wajah.",
+        "faidah": "Niat wajib dihadirkan di dalam hati bersamaan saat air pertama kali menyentuh bagian wajah. Jika niat hanya dilakukan sebelum membasuh wajah lalu hilang saat air menyentuh wajah, maka wudhunya tidak sah."
       },
       {
         "id": 2,
@@ -99,7 +108,8 @@
         "id": 3,
         "arabic": "(والرابع مسح بعض الرأس) من ذكر أو أنثى أو مسح بعض شعر في حد الرأس (والخامس غسل الرجلين مع الكعبين) إن لم يكن المتوضئ لابساً للخفين (والسادس الترتيب على ما ذكرناه)",
         "makna_gandul": "Lan utawi kaping papat iku ngusap sebagian sirah utawa sebagian rambut ing watese sirah. Lan utawi kaping lima iku mbasuh sikil loro sarta polok (mata kaki) loro. Lan utawi kaping enem iku tertib ing atase perkara kang wis nutur sopo ingsun.",
-        "translation": "Keempat, mengusap sebagian kepala atau sebagian rambut di batas kepala. Kelima, membasuh kedua kaki beserta kedua mata kaki (jika tidak memakai khuf). Keenam, tertib (berurutan) sesuai yang telah disebutkan."
+        "translation": "Keempat, mengusap sebagian kepala atau sebagian rambut di batas kepala. Kelima, membasuh kedua kaki beserta kedua mata kaki (jika tidak memakai khuf). Keenam, tertib (berurutan) sesuai yang telah disebutkan.",
+        "faidah": "Batas minimal mengusap kepala adalah sampainya air ke sebagian kecil kulit kepala atau sehelai rambut yang masih berada di dalam batas kepala (bukan ujung rambut panjang yang menjuntai keluar batas kepala)."
       }
     ]
   },
@@ -116,13 +126,15 @@
         "id": 2,
         "arabic": "(والنوم على غير هيئة المتمكن) من الأرض بمقعدته (وزوال العقل بسكر أو مرض) كجنون أو إغماء (ولمس الرجل المرأة الأجنبية من غير حائل)",
         "makna_gandul": "Lan kaping pindo turu ing atase saliyane tingkahe wong kang netepake bokonge ing bumi. Lan kaping telu ilange akal sebab mendem utawa lara. Lan kaping papat gepoke wong lanang ing wong wadon ajnabiyah (dudu mahram) tanpa aling-aling.",
-        "translation": "Kedua, tidur dalam posisi pantat tidak menetap rapat di tempat duduk. Ketiga, hilang akal karena mabuk, gila, atau pingsan. Keempat, bersentuhannya kulit laki-laki dan perempuan bukan mahram tanpa penghalang."
+        "translation": "Kedua, tidur dalam posisi pantat tidak menetap rapat di tempat duduk. Ketiga, hilang akal karena mabuk, gila, atau pingsan. Keempat, bersentuhannya kulit laki-laki dan perempuan bukan mahram tanpa penghalang.",
+        "faidah": "Dalam mazhab Syafi'i, bersentuhan kulit antara laki-laki dan perempuan dewasa bukan mahram membatalkan wudhu kedua belah pihak secara mutlak, baik disertai syahwat maupun tidak, kecuali jika yang tersentuh adalah rambut, kuku, atau gigi."
       },
       {
         "id": 3,
         "arabic": "(ومس فرج الآدمي بباطن الكف) من نفسه أو غيره، ذكراً كان أو أنثى، صغيراً أو كبيراً، حياً أو ميتاً (ومس حلقة دبره على الجديد)",
         "makna_gandul": "Lan kaping lima ndemek kemaluane anak Adam kelawan njerone telapak tangan. Lan kaping enem ndemek bunderane dubure miturut qoul jadid.",
-        "translation": "Kelima, menyentuh kemaluan manusia dengan telapak tangan bagian dalam (baik milik sendiri maupun orang lain). Keenam, menyentuh lingkar dubur menurut qoul jadid."
+        "translation": "Kelima, menyentuh kemaluan manusia dengan telapak tangan bagian dalam (baik milik sendiri maupun orang lain). Keenam, menyentuh lingkar dubur menurut qoul jadid.",
+        "faidah": "Yang membatalkan wudhu adalah menyentuh dengan telapak tangan bagian dalam (termasuk bagian dalam jari-jari). Jika tersentuh punggung tangan, sisi tepi telapak tangan, atau ujung jari bagian luar, maka wudhu tidak batal."
       }
     ]
   },
@@ -133,13 +145,15 @@
         "id": 1,
         "arabic": "(فصل): في موجبات الغسل (والذي يوجب الغسل ستة أشياء ثلاثة تشترك فيها الرجال والنساء وهي التقاء الختانين وإنزال المني والموت) إلا الشهيد (وثلاثة تختص بها النساء وهي الحيض والنفاس والولادة)",
         "makna_gandul": "Utawi iki iku fashl ing dalem nerangake piro-piro perkara kang majibake adus. Lan utawi perkara kang majibake adus iku enem: telu kang sekutuan antarane lanang lan wadon yaiku ketemune khitan loro (jima'), metune mani, lan mati. Lan telu kang khusus keduwe wadon yaiku haid, nifas, lan nglairake.",
-        "translation": "Pasal: Menerangkan hal-hal yang mewajibkan mandi. Ada enam perkara: tiga berlaku bagi laki-laki dan perempuan yaitu berhubungan badan, keluar mani, dan meninggal dunia (selain syahid); serta tiga khusus perempuan yaitu haid, nifas, dan melahirkan."
+        "translation": "Pasal: Menerangkan hal-hal yang mewajibkan mandi. Ada enam perkara: tiga berlaku bagi laki-laki dan perempuan yaitu berhubungan badan, keluar mani, dan meninggal dunia (selain syahid); serta tiga khusus perempuan yaitu haid, nifas, dan melahirkan.",
+        "faidah": "Syahid dunia (muslim yang gugur langsung di medan perang melawan kafir harbi) haram dimandikan dan disolati agar bekas darah syahidnya tetap melekat sebagai saksi kemuliaan di hari kiamat."
       },
       {
         "id": 2,
         "arabic": "(فصل): (وفرائض الغسل ثلاثة أشياء) أحدها (النية) فينوي الجنب رفع الجنابة أو الحدث الأكبر (وإزالة النجاسة إن كانت على بدنه وإيصال الماء إلى جميع الشعر والبشرة)",
         "makna_gandul": "Lan utawi piro-piro fardhune adus iku telung perkara: kaping pisan niat ngilangake junub utawa hadats gedhe, kaping pindo ngilangake najis lamun ono najis ing badane, lan kaping telu nekakake banyu maring sekabehane rambut lan kulit.",
-        "translation": "Fardhu mandi ada tiga perkara: pertama niat menghilangkan junub atau hadats besar, kedua menghilangkan najis jika ada pada tubuhnya, dan ketiga meratakan air ke seluruh rambut dan kulit."
+        "translation": "Fardhu mandi ada tiga perkara: pertama niat menghilangkan junub atau hadats besar, kedua menghilangkan najis jika ada pada tubuhnya, dan ketiga meratakan air ke seluruh rambut dan kulit.",
+        "faidah": "Dalam mandi wajib tidak diwajibkan berkumur dan menghirup air ke hidung (keduanya sunnah), namun wajib menyela-nyela rambut yang tebal serta lipatan kulit (seperti telinga dan pusar) agar air merata sempurna."
       }
     ]
   },
@@ -150,13 +164,15 @@
         "id": 1,
         "arabic": "(فصل): في التيمم (وشرائط التيمم خمسة أشياء) أحدها (وجود العذر بسفر أو مرض ودخول وقت الصلاة وطلب الماء) بعد دخول الوقت (وتعذر استعماله) حساً أو شرعاً (والتراب الطاهر) غير المستعمل",
         "makna_gandul": "Utawi iki iku fashl ing dalem nerangake tayammum. Lan utawi piro-piro syarate tayammum iku lima: anane udzur sebab lelungan utawa lara, mlebu wektu sholat, nggoleki banyu sakwise mlebu wektu, ora kuasane nganggo banyu, lan lebu kang suci.",
-        "translation": "Pasal: Tentang tayammum. Syarat tayammum ada lima: adanya uzur karena safar atau sakit, telah masuk waktu sholat, telah mencari air setelah masuk waktu, tidak mampu menggunakan air (secara fisik atau syarak), dan menggunakan debu yang suci."
+        "translation": "Pasal: Tentang tayammum. Syarat tayammum ada lima: adanya uzur karena safar atau sakit, telah masuk waktu sholat, telah mencari air setelah masuk waktu, tidak mampu menggunakan air (secara fisik atau syarak), dan menggunakan debu yang suci.",
+        "faidah": "Satu kali tayammum hanya sah digunakan untuk mengerjakan satu kali sholat fardhu (misalnya sholat Zuhur saja), namun boleh dipakai untuk mengerjakan beberapa kali sholat sunnah sepuasnya."
       },
       {
         "id": 2,
         "arabic": "(وفرائضه أربعة أشياء) أحدها (النية) فيستبيح فرض الصلاة (ومسح الوجه ومسح اليدين مع المرفقين والترتيب) بين المسحتين",
         "makna_gandul": "Lan utawi piro-piro fardhune tayammum iku papat: kaping pisan niat (supaya wenang nglakoni fardhu sholat), kaping pindo ngusap rai, kaping telu ngusap tangan loro sarta sikut loro, lan kaping papat tertib.",
-        "translation": "Fardhu tayammum ada empat: pertama niat (agar diperbolehkan melakukan sholat fardhu), kedua mengusap wajah, ketiga mengusap kedua tangan beserta kedua siku, dan keempat tertib."
+        "translation": "Fardhu tayammum ada empat: pertama niat (agar diperbolehkan melakukan sholat fardhu), kedua mengusap wajah, ketiga mengusap kedua tangan beserta kedua siku, dan keempat tertib.",
+        "faidah": "Debu yang sah untuk tayammum adalah tanah murni yang suci dan berdebu (menempel di tangan), tidak boleh bercampur tepung, kapur, atau pasir kasar yang tidak mengandung debu."
       }
     ]
   },
@@ -167,13 +183,15 @@
         "id": 1,
         "arabic": "(فصل): في إزالة النجاسات (وكل مائع خرج من السبيلين نجس إلا المني) من آدمي أو غيره إلا كلب وخنزير (وغسل جميع الأبوال والأرواث واجب إلا بول الصبي الذي لم يأكل الطعام فإنه يطهر برش الماء عليه)",
         "makna_gandul": "Utawi iki iku fashl ing dalem ngilangake piro-piro najis. Lan utawi saben-saben barang cuwer kang metu saking dalan loro iku najis kejaba mani. Lan utawi mbasuh sekabehane uyuh lan telek iku wajib kejaba uyuhe bayi lanang kang durung mangan panganan, mongko suci kelawan diciprati banyu.",
-        "translation": "Pasal: Tentang menghilangkan najis. Setiap cairan yang keluar dari dua jalan hukumnya najis kecuali mani. Membasuh semua jenis kencing dan kotoran hukumnya wajib, kecuali kencing bayi laki-laki yang belum makan makanan (selain ASI), maka cukup disucikan dengan memercikkan air."
+        "translation": "Pasal: Tentang menghilangkan najis. Setiap cairan yang keluar dari dua jalan hukumnya najis kecuali mani. Membasuh semua jenis kencing dan kotoran hukumnya wajib, kecuali kencing bayi laki-laki yang belum makan makanan (selain ASI), maka cukup disucikan dengan memercikkan air.",
+        "faidah": "Keringanan memercikkan air (tanpa perlu mengalirkan air) hanya berlaku untuk kencing bayi laki-laki yang belum berusia 2 tahun dan belum mengonsumsi makanan atau minuman apa pun selain ASI untuk mengenyangkan."
       },
       {
         "id": 2,
         "arabic": "(وتغسل) النجاسة (من ولوغ الكلب والخنزير سبع مرات إحداهن بالتراب وتغسل من سائر النجاسات مرة تأتي عليها والثلاث أفضل)",
         "makna_gandul": "Lan dibasuh opo najis saking jilatane asu lan celeng ping pitu, utawi salah sijine iku kelawan lebu. Lan dibasuh saking sekabehane najis liyane sepisan kang warata, lan ping telu iku luwih utama.",
-        "translation": "Najis akibat jilatan anjing dan babi dibasuh tujuh kali yang salah satunya dicampur dengan tanah/debu. Sedangkan najis lainnya cukup dibasuh sekali hingga hilang sifatnya, dan tiga kali adalah lebih utama."
+        "translation": "Najis akibat jilatan anjing dan babi dibasuh tujuh kali yang salah satunya dicampur dengan tanah/debu. Sedangkan najis lainnya cukup dibasuh sekali hingga hilang sifatnya, dan tiga kali adalah lebih utama.",
+        "faidah": "Dalam Hasyiyah Al-Bajuri dijelaskan bahwa najis 'ainiyah (yang masih tampak warna, bau, atau rasanya) wajib dihilangkan wujudnya terlebih dahulu sebelum dibasuh, sedangkan najis hukmiyah (bekas najis yang sudah kering tak berbekas) cukup dialiri air satu kali."
       }
     ]
   }
