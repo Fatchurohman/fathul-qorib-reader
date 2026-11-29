@@ -1,0 +1,69 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamil Hudud (Had Zina & Qadzaf)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام الحدود (الزاني على ضربين محصن وغير محصن، فالمحصن حده الرجم، وغير المحصن حده مائة جلدة وتغريب عام إلى مسافة القصر)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum had. Wong kang zina iku ana rong werna: muhshan (wis tau nikah sah) hukumane dirajam, lan ghairu muhshan (durung tau nikah) hukumane dicambuk satus kali lan diasingake sak taun adoh e jarak qashar.",
+        "translation": "Kitab Hukum-Hukum Had. Pelaku zina terbagi dua: muhshan (sudah pernah menikah secara sah) hukumannya adalah rajam, sedangkan ghairu muhshan (belum pernah menikah) hukumannya adalah 100 kali cambukan dan diasingkan selama satu tahun sejauh jarak qashar."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (وإذا قذف غيره بالزنا فعليه حد القذف بثمانية شرائط... وحد القذف ثمانون جلدة للحر وأربعون للعبد، ويسقط حد القذف بثلاثة أشياء إقامة البينة أو عفو المقذوف أو اللعان في حق الزوجة)",
+        "makna_gandul": "Lan sapane wong kang nuduh zina maring wong liya tanpa bukti (qadzaf), mongko kena had qadzaf yaiku dicambuk wolung puluh kali (keduwe wong merdeka). Had qadzaf gugur sebab telung perkara: nekakake papat saksi, dimaafake wong kang dituduh, utawa sumpah li'an keduwe bojo.",
+        "translation": "Pasal: Barang siapa menuduh orang lain berzina tanpa bukti (qadzaf), maka dikenai had qadzaf berupa 80 kali cambukan bagi orang merdeka (40 bagi budak). Had ini gugur karena tiga hal: mendatangkan empat saksi, dimaafkan oleh pihak tertuduh, atau sumpah li'an bagi suami terhadap istri."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Had Minum Khamr (Minuman Keras)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (ومن شرب خمراً أو شراباً مسكراً يحد أربعين جلدة، ويجوز للإمام أن يبلغ به ثمانين على وجه التعزير، ويجب عليه بأحد أمرين بالبينة أو الإقرار ولا يحد بالقيء والاستنكاه)",
+        "makna_gandul": "Utawi iki iku fashl: Sapane wong kang ngombe khamr utawa ombenan kang mendemi, mongko dicambuk patang puluh kali, lan imam wenang nambah nganti wolung puluh minangka ta'zir. Hukumane tetep sebab saksi loro utawa pengakuan, ora mung sebab mambu utawa mutah.",
+        "translation": "Pasal: Barang siapa meminum khamr atau minuman memabukkan lainnya, maka dikenai had 40 kali cambukan, dan hakim boleh menambahnya hingga 80 kali sebagai ta'zir. Hukuman ini ditetapkan melalui dua saksi atau pengakuan, bukan semata-mata karena bau mulut atau muntah."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Had Mencuri (Sariqah) & Begal (Qathi'ut Thariq)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (وتقطع يد السارق بثلاث شرائط أن يكون بالغاً عاقلاً وأن يسرق نصاباً قيمته ربع دينار من حرز مثله لا ملك له فيه ولا شبهة في مال المسروق منه، وتقطع يده اليمنى من مفصل الكوع فإن سرق ثانياً قطعت رجله اليسرى)",
+        "makna_gandul": "Utawi iki iku fashl: Diketok tangane maling kelawan telung syarat: baligh lan berakal, nyolong tekan nishab (seperempat dinar emas) saking panggonan panyimpenan kang aman (hirz), lan ora duwe hak milik/syubhat ing barang mau. Sing diketok tangan tengen ing ugel-ugel.",
+        "translation": "Pasal: Hukuman potong tangan bagi pencuri berlaku dengan tiga syarat: baligh dan berakal, mencuri mencapai nisab senilai 1/4 dinar emas dari tempat penyimpanan yang layak (hirz), serta tidak ada kepemilikan atau syubhat atas barang tersebut. Tangan kanan dipotong dari pergelangan."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (وقطاع الطريق على أربعة أقسام إن قتلوا ولم يأخذوا المال قتلوا، وإن قتلوا وأخذوا المال قتلوا وصلبوا، وإن أخذوا المال ولم يقتلوا تقطع أيديهم وأرجلهم من خلاف، وإن أخافوا السبيل ولم يأخذوا مالاً ولم يقتلوا حبسوا وعزروا)",
+        "makna_gandul": "Lan begal (qathi'ut thariq) iku papat bagian: yen mateni tanpa njupuk harta dihukum mati; yen mateni lan njupuk harta dihukum mati lan disalib; yen njupuk harta tanpa mateni diketok tangan lan sikile kanthi silang; yen mung meden-medeni dalan dikunjara lan dita'zir.",
+        "translation": "Pelaku perampokan/begal (hirabah) ada empat kategori: jika membunuh tanpa mengambil harta dihukum mati; jika membunuh dan mengambil harta dihukum mati lalu disalib; jika mengambil harta tanpa membunuh dipotong tangan dan kaki secara bersilang; jika hanya menakut-nakuti jalanan maka dipenjara dan dita'zir."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Membela Diri (Shail) & Pemberontak (Bughat)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (ومن قصد بأذى في نفسه أو ماله أو حريمه فقاتل عن ذلك وقتل فلا ضمان عليه، وعلى راكب الدابة ضمان ما أتلفته دابته... ويقاتل أهل البغي بثلاث شرائط أن يكونوا في منعة وأن يخرجوا عن قبضة الإمام وأن يكون لهم تأويل سائغ)",
+        "makna_gandul": "Utawi iki iku fashl: Sapane wong kang diserang awake, hartane, utawa keluargane, banjur mbela diri nganti mateni penyerange mongko ora kena denda/qishash. Lan pemberontak (bughat) diperangi yen duwe kekuatan, metu saking ketaatan imam, lan duwe alasan/ta'wil tertentu.",
+        "translation": "Pasal: Barang siapa diserang jiwa, harta, atau kehormatannya lalu membela diri hingga menewaskan penyerang, maka tidak ada tanggungan ganti rugi/qishash atasnya. Adapun pemberontak (bughat) diperangi oleh negara jika memiliki kekuatan, keluar dari ketaatan pemimpin sah, dan memiliki takwil sendiri."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Murtad & Meninggalkan Sholat (Penutup Kitab Hudud)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (ومن ارتد عن الإسلام استتيب ثلاثاً فإن تاب وإلا قتل ولم يغسل ولم يصل عليه ولم يدفن في مقابر المسلمين... وتارك الصلاة على ضربين أحدهما أن يتركها غير معتقد لوجوبها فحكمه حكم المرتد، والثاني أن يتركها كسلاً معتقداً لوجوبها فيستتاب فإن تاب وصلى وإلا قتل حداً وحكمه حكم المسلمين)",
+        "makna_gandul": "Utawi iki iku fashl: Sapane wong kang murtad dikon taubat; lamun ora gelem taubat dihukum mati, ora didusi, ora disolati, lan ora dikubur ing kuburan muslim. Wong kang ninggalake sholat yen ngingkari wajibe hukume murtad; yen ninggalake sebab males nanging tetep percaya wajib, dikon taubat, yen tetep ora gelem dihukum had nanging tetep hukume muslim.",
+        "translation": "Pasal: Orang yang murtad diminta bertaubat; jika menolak maka dikenai hukuman, tidak dimandikan, tidak disolati, dan tidak dimakamkan di pemakaman muslim. Orang yang meninggalkan sholat karena mengingkari kewajibannya dihukumi murtad; sedangkan yang meninggalkannya karena malas namun tetap meyakini kewajibannya diminta bertaubat dan statusnya tetap muslim."
+      }
+    ]
+  }
+]
