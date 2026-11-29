@@ -1,0 +1,41 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamil Jinayat (Macam-Macam Pembunuhan & Qishash)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام الجنايات (القتل على ثلاثة أضرب عمد محض وخطأ محض وعمد خطأ) فالعمد المحض أن يعمد إلى ضربه بما يقتل غالباً ويقصد قتله بذلك فيجب القود عليه فإن عفا عنه وجبت دية مغلظة حالة في مال القاتل",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum jinayat (pidana). Mateni wong iku ana telung werna: sengaja murni ('amd mahdh), ora sengaja/salah murni (khatha' mahdh), lan kaya sengaja (syibhul 'amd). Mateni sengaja murni wajib diqishash; lamun dimaafake dening ahli waris wajib bayar diyat mughallazhah (abot) kanthi kontan saking hartane pelaku.",
+        "translation": "Kitab Hukum-Hukum Jinayat. Pembunuhan terbagi menjadi tiga macam: sengaja murni, tidak sengaja (tersalah) murni, dan semi sengaja. Pembunuhan sengaja murni (menggunakan alat yang lazimnya mematikan dengan niat membunuh) mewajibkan hukum qishash; jika dimaafkan ahli waris, wajib membayar diyat berat secara tunai dari harta pelaku."
+      },
+      {
+        "id": 2,
+        "arabic": "(والخطأ المحض أن يرمي إلى شيء فيصيب رجلاً فيقتله فلا قود عليه بل تجب عليه دية مخففة على العاقلة مؤجلة في ثلاث سنين، وعمد الخطأ أن يقصد ضربه بما لا يقتل غالباً فيموت فلا قود عليه بل تجب دية مغلظة على العاقلة مؤجلة في ثلاث سنين)",
+        "makna_gandul": "Mateni salah murni (kayata manah kewan malah kena menungsa) ora kena qishash nanging wajib diyat mukhaffafah (entheng) ditanggung keluarga ('aqilah) dicicil telung taun. Mateni semi sengaja (nggebug nganggo alat kang biasane ora mateni nanging mati) ora kena qishash nanging wajib diyat abot ditanggung keluarga dicicil telung taun.",
+        "translation": "Pembunuhan tidak sengaja murni (misal memanah sasaran lalu meleset mengenai orang hingga mati) tidak dikenai qishash, melainkan diyat ringan yang ditanggung keluarga ('aqilah) dan diangsur selama 3 tahun. Pembunuhan semi sengaja (memukul dengan alat yang biasanya tidak mematikan namun korban meninggal) tidak dikenai qishash, melainkan diyat berat yang ditanggung 'aqilah selama 3 tahun."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Syarat Qishash & Qishash Anggota Badan",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (وشرائط وجوب القصاص أربعة أن يكون القاتل بالغاً عاقلاً وأن لا يكون والداً للمقتول وأن لا يكون المقتول أنقص من القاتل بكفر أو رق، وتقتل الجماعة بالواحد، وكل شخصين جرى القصاص بينهما في النفس يجري بينهما في الأطراف)",
+        "makna_gandul": "Utawi iki iku fashl: Syarate wajibe qishash iku papat: pelakune baligh, duwe akal, dudu wong tuwane korban, lan derajate korban ora luwih asor (sebab kafir utawa budak). Wong akeh kang bareng-bareng mateni wong siji kabeh kena qishash. Lan qishash uga berlaku ing anggota badan.",
+        "translation": "Pasal: Syarat wajib qishash ada empat: pelaku sudah baligh, berakal, bukan orang tua dari korban, dan korban tidak lebih rendah statusnya (karena kekufuran atau perbudakan). Sekelompok orang yang bersama-sama membunuh satu orang semuanya dikenai qishash. Qishash juga berlaku pada luka/pemotongan anggota badan yang sepadan."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Kadar Diyat (Denda Nyawa & Anggota Badan)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والدية على ضربين مغلظة ومخففة، فالمغلظة مائة من الإبل ثلاثون حقة وثلاثون جذعة وأربعون خلفة في بطونها أولادها، والمخففة مائة من الإبل عشرون حقة وعشرون جذعة وعشرون بنت لبون وعشرون ابن لبون وعشرون بنت مخاض، ودية المرأة على النصف من دية الرجل)",
+        "makna_gandul": "Utawi iki iku fashl: Diyat iku ana loro: abot (mughallazhah) lan entheng (mukhaffafah). Diyat abot iku 100 unta (30 hiqqah, 30 jadza'ah, 40 khalifah/meteng). Diyat entheng iku 100 unta dibagi lima jenis (saben jenis 20 ekor). Lan diyate wong wadon iku separone diyate wong lanang.",
+        "translation": "Pasal: Diyat terbagi dua: berat dan ringan. Diyat berat adalah 100 ekor unta (30 unta hiqqah, 30 jadza'ah, dan 40 unta bunting). Diyat ringan adalah 100 ekor unta yang dibagi rata 5 jenis masing-masing 20 ekor. Adapun diyat wanita adalah setengah dari diyat laki-laki."
+      }
+    ]
+  }
+]
