@@ -1,0 +1,87 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamish Shiyam (Syarat Wajib & Fardhu Puasa)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام الصيام (وشرائط وجوب الصيام ثلاثة أشياء الإسلام والبلوغ والعقل والقدرة على الصوم) وفي بعض النسخ أربعة أشياء بإسقاط حرف العطف أو إثباته، فلا يجب الصوم على كافر أصلي ولا صبي ولا مجنون ولا عاجز عنه لكبر أو مرض لا يرجى برؤه",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum pasa. Lan utawi piro-piro syarate wajibe pasa iku papat perkara: Islam, baligh, duwe akal, lan kuasa nglakoni pasa. Mongko ora wajib pasa ing atase wong kafir asli, bocah cilik, wong edan, lan wong kang apes sebab tuwa banget utawa lara kang ora diarep-arep warase.",
+        "translation": "Kitab Hukum-Hukum Puasa. Syarat wajib puasa ada empat perkara: Islam, baligh, berakal, dan mampu berpuasa. Maka puasa tidak wajib atas orang kafir asli, anak kecil, orang gila, dan orang yang tidak mampu karena usia sangat tua atau sakit menahun yang tidak diharapkan sembuhnya."
+      },
+      {
+        "id": 2,
+        "arabic": "(وفرائض الصوم أربعة أشياء) أحدها (النية) بالقلب في كل ليلة من رمضان (والإمساك عن الأكل والشرب) وإن قل المأكول والمشروب (والجماع) عامداً مختاراً (وتعمد القيء) فإن غلبه القيء لم يبطل صومه",
+        "makna_gandul": "Lan utawi piro-piro fardhune pasa iku papat perkara: kaping pisan niat ing ati ing saben wengi Ramadhan, kaping pindo ngempet saking mangan lan ngombe senajan sithik, kaping telu ngempet saking jima' kelawan sengaja, lan kaping papat ngempet saking sengaja mutah (lamun mutah ora sengaja mongko ora batal pasane).",
+        "translation": "Fardhu (rukun) puasa ada empat perkara: pertama niat di dalam hati pada setiap malam Ramadhan, kedua menahan diri dari makan dan minum meskipun sedikit, ketiga menahan diri dari berhubungan badan secara sengaja, dan keempat menahan diri dari sengaja muntah (jika muntah tidak sengaja maka puasanya tidak batal)."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Hal-Hal yang Membatalkan Puasa",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(والذي يفطر به الصائم عشرة أشياء) أحدها (ما وصل عمداً إلى الجوف أو الرأس) من منفذ مفتوح (والحقنة في أحد السبيلين) أي القبل والدبر (والقيء عمداً والوطء عمداً في الفرج)",
+        "makna_gandul": "Lan utawi perkara kang mbatalake pasa iku sepuluh perkara: kaping pisan barang kang mlebu kelawan sengaja maring njerone weteng utawa sirah lewat bolongan kang mbukak, kaping pindo nglebokake obat lewat salah sijine dalan loro (qubul utawa dubur), kaping telu mutah kelawan sengaja, lan kaping papat jima' kelawan sengaja.",
+        "translation": "Hal-hal yang membatalkan puasa ada sepuluh perkara: pertama sesuatu yang masuk secara sengaja ke dalam rongga tubuh atau kepala melalui lubang terbuka, kedua memasukkan obat melalui qubul atau dubur, ketiga sengaja muntah, dan keempat berhubungan badan secara sengaja."
+      },
+      {
+        "id": 2,
+        "arabic": "(والإنزال عن مباشرة) بلا حائل أو بلمس وتقبيل (والحيض والنفاس والجنون) ولو لحظة (والإغماء) إذا استغرق جميع النهار (والردة) وهي قطع الإسلام",
+        "makna_gandul": "Lan kaping lima metune mani sebab gepokan kulit tanpa aling-aling (kayata ngambung utawa ndemek), kaping enem haid, kaping pitu nifas, kaping wolu edan senajan sedhela, kaping sanga semaput sedina muput, lan kaping sepuluh murtad (metu saking Islam).",
+        "translation": "Kelima keluar mani karena sentuhan langsung (seperti mencium atau menyentuh), keenam haid, ketujuh nifas, kedelapan gila meskipun sebentar, kesembilan pingsan sepanjang hari penuh, dan kesepuluh murtad (keluar dari Islam)."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Sunnah Puasa & Hari-Hari yang Diharamkan Puasa",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(ويستحب في الصوم ثلاثة أشياء تعجيل الفطر) إذا تحقق غروب الشمس (وتأخير السحور) ما لم يقع في شك (وترك الهجر من الكلام) أي الفحش كالغيبة والنميمة والكذب",
+        "makna_gandul": "Lan disunnahake ing dalem pasa opo telung perkara: kaping pisan nyepetake buka nalika wis yakin surupe srengenge, kaping pindo ngakhirake sahur selagine ora tumiba ing mamang, lan kaping telu ninggalake omongan ala kayata ngrasani, adu-adu, lan goroh.",
+        "translation": "Disunnahkan dalam berpuasa tiga perkara: pertama menyegerakan berbuka apabila sudah yakin matahari terbenam, kedua mengakhirkan makan sahur selama tidak masuk waktu ragu, dan ketiga meninggalkan perkataan keji atau sia-sia seperti ghibah, adu domba, dan berdusta."
+      },
+      {
+        "id": 2,
+        "arabic": "(ويحرم صيام خمسة أيام العيدان) أي عيد الفطر وعيد الأضحى (وأيام التشريق الثلاثة) وهي ثلاثة أيام بعد يوم النحر (ويكره) تحريماً (صوم يوم الشك إلا أن يوافق عادة له)",
+        "makna_gandul": "Lan haram opo pasa ing limang dina: dina riyaya loro (Idul Fitri lan Idul Adha), lan telung dina Tasyriq (tanggal 11, 12, 13 Dzulhijjah). Lan haram pasa ing dina Syak (tanggal 30 Sya'ban kang diragokake) kejaba ngepasi kebiasaan pasane (kayata pasa Senin-Kamis).",
+        "translation": "Haram berpuasa pada lima hari: dua hari raya (Idul Fitri dan Idul Adha) serta tiga hari Tasyriq (11, 12, dan 13 Dzulhijjah). Haram pula berpuasa pada hari Syak (30 Sya'ban yang diragukan masuknya Ramadhan), kecuali bertepatan dengan kebiasaan puasa sunnahnya (seperti Senin-Kamis)."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Kaffarah Jima', Qadha & Fidyah",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(ومن وطئ في نهار رمضان عامداً في الفرج فعليه القضاء والكفارة وهي عتق رقبة مؤمنة فإن لم يجد فصيام شهرين متتابعين فإن لم يستطع فإطعام ستين مسكيناً لكل مسكين مد)",
+        "makna_gandul": "Lan utawi sapane wong kang jima' ing awane Ramadhan kelawan sengaja mongko wajib ing atase wong mau opo qadha lan kaffarah: yaiku merdekakake budak mukmin, lamun ora nemu mongko pasa rong wulan terus-terusan, lamun ora kuasa mongko aweh mangan sewidak wong miskin, saben wong sak mud (kurang luwih 6-7 ons beras).",
+        "translation": "Barang siapa berhubungan badan di siang hari Ramadhan secara sengaja, maka wajib atasnya qadha dan kaffarah: memerdekakan budak mukmin; jika tidak mampu maka berpuasa dua bulan berturut-turut; jika tidak mampu maka memberi makan 60 orang miskin, masing-masing 1 mud (±600–700 gram makanan pokok)."
+      },
+      {
+        "id": 2,
+        "arabic": "(والشيخ الكبير إن عجز عن الصوم يفطر ويطعم عن كل يوم مداً، والحامل والمرضع إن خافتا على أنفسهما أفطرتا وعليهما القضاء وإن خافتا على أولادهما أفطرتا وعليهما القضاء والكفارة عن كل يوم مد، والمريض والمسافر سفراً طويلاً يفطران ويقضيان)",
+        "makna_gandul": "Lan wong tuwa banget kang ora kuasa pasa iku oleh buka lan aweh fidyah sak mud saben dina. Wong meteng lan nyusoni lamun kuwatir marang awake dhewe mongko wajib qadha thok; lamun kuwatir marang anake mongko wajib qadha lan fidyah. Wong lara lan musafir lelungan adoh iku oleh buka lan wajib qadha.",
+        "translation": "Orang lanjut usia yang tidak mampu berpuasa boleh berbuka dan wajib membayar fidyah 1 mud tiap hari. Wanita hamil dan menyusui jika khawatir terhadap dirinya sendiri hanya wajib qadha; jika khawatir terhadap anaknya saja maka wajib qadha sekaligus fidyah 1 mud tiap hari. Orang sakit dan musafir perjalanan jauh boleh berbuka dan wajib mengqadha."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: I'tikaf (Penutup Kitab Shiyam)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): في الاعتكاف (والاعتكاف سنة مستحبة) في كل وقت وهو في العشر الأواخر من رمضان آكد (وله شرطان النية واللبث في المسجد) بقدر ما يسمى عكوفاً فوق قدر الطمأنينة",
+        "makna_gandul": "Utawi iki iku fashl ing dalem nerangake i'tikaf. Lan utawi i'tikaf iku sunnah ing saben wektu, lan ing sepuluh dina pungkasan Ramadhan iku luwih utama. Lan utawi syarate i'tikaf iku loro: niat lan meneng ing masjid sak ukuran luwih saking thuma'ninah.",
+        "translation": "Pasal: Tentang I'tikaf. I'tikaf hukumnya sunnah di setiap waktu, dan lebih ditekankan pada sepuluh hari terakhir bulan Ramadhan. Syaratnya ada dua: niat dan berdiam diri di dalam masjid melebihi kadar thuma'ninah."
+      },
+      {
+        "id": 2,
+        "arabic": "(ولا يخرج من الاعتكاف المنذور إلا لحاجة الإنسان أو عذر من حيض أو مرض لا يمكن المقام معه، ويبطل بالوطء) عامداً مختاراً عالماً بالتحريم",
+        "makna_gandul": "Lan ora kena metu saking i'tikaf kang dinadzari kejaba sebab hajat menungsa (kayata pipis/BAB) utawa udzur kayata haid utawa lara kang ora bisa tetep ing masjid. Lan batal opo i'tikaf sebab jima' kelawan sengaja.",
+        "translation": "Tidak boleh keluar dari i'tikaf yang dinazarkan kecuali karena kebutuhan manusiawi (seperti buang air) atau uzur seperti haid atau sakit yang tidak memungkinkan tetap di masjid. Dan i'tikaf menjadi batal karena berhubungan badan secara sengaja."
+      }
+    ]
+  }
+]
