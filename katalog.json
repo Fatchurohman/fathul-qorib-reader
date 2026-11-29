@@ -13,5 +13,10 @@
     "id": "zakat",
     "kitab_title": "Kitab Zakat",
     "file": "zakat.json"
+  },
+  {
+    "id": "puasa",
+    "kitab_title": "Kitab Shiyam (Puasa)",
+    "file": "puasa.json"
   }
 ]
