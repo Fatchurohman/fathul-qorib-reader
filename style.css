@@ -579,3 +579,39 @@ body {
     font-style: italic;
 }
 
+/* Tombol & Kotak Faidah Hasyiyah */
+.faidah-wrapper {
+    margin-top: 12px;
+    padding-top: 10px;
+    border-top: 1px dashed var(--border-color);
+}
+
+.faidah-toggle-btn {
+    background: var(--bg-subcard);
+    color: var(--accent-gold);
+    border: 1px solid var(--border-color);
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    transition: background 0.2s;
+}
+
+.faidah-toggle-btn:hover {
+    background: var(--bg-gandul);
+}
+
+.faidah-box {
+    margin-top: 10px;
+    padding: 12px 14px;
+    background: var(--bg-subcard);
+    border-left: 3px solid var(--accent-gold);
+    border-radius: 6px;
+    font-size: 0.9rem;
+    line-height: 1.6;
+    color: var(--text-main);
+}
