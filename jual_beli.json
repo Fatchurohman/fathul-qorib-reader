@@ -1,0 +1,122 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamil Buyu' (Macam-Macam Jual Beli & Syaratnya)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام البيوع وغيرها من المعاملات (البيوع ثلاثة أشياء بيع عين مشاهدة فجائز، وبيع شيء موصوف في الذمة فجائز إذا وجدت الصفة على ما وصف به، وبيع عين غائبة لم تشاهد فلا يجوز)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum jual beli. Jual beli iku telung werna: adol barang kang ketok langsung (sah), adol barang kang disifati ing tanggungan/pesanan (sah lamun cocog sifate), lan adol barang ghaib kang durung tau didelok (ora sah).",
+        "translation": "Kitab Hukum-Hukum Jual Beli dan Muamalah. Jual beli ada tiga macam: jual beli barang yang terlihat langsung (sah), jual beli barang dengan spesifikasi dalam tanggungan/pesanan (sah jika sesuai sifatnya), dan jual beli barang tidak terlihat yang belum pernah disaksikan (tidak sah)."
+      },
+      {
+        "id": 2,
+        "arabic": "(ويصح بيع كل طاهر منتفع به مملوك، ولا يصح بيع عين نجسة ولا ما لا منفعة فيه)",
+        "makna_gandul": "Lan sah opo adol saben-saben barang kang suci, ana manfaate, lan dadi milike. Lan ora sah adol barang najis lan barang kang ora ana manfaate.",
+        "translation": "Sah hukumnya menjual setiap barang yang suci, bermanfaat, dan dimiliki secara sah. Dan tidak sah menjual benda najis serta benda yang tidak memiliki manfaat."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Riba & Khiyar (Hak Pilih dalam Jual Beli)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والربا في الذهب والفضة والمطعومات، ولا يجوز بيع الذهب بالذهب ولا الفضة كذلك إلا متماثلاً نقداً، ولا بيع ما ابتاعه حتى يقبضه، ولا بيع اللحم بالحيوان)",
+        "makna_gandul": "Utawi iki iku fashl: Lan riba iku dumadi ing emas, perak, lan panganan. Ora wenang ijol-ijolan emas karo emas utawa perak karo perak kejaba podo timbangane lan kontan. Lan ora wenang adol barang kang lagi dituku sadurunge ditampa barang mau.",
+        "translation": "Pasal: Riba berlaku pada emas, perak, dan bahan makanan. Tidak boleh menukar emas dengan emas atau perak dengan perak kecuali sama timbangannya dan tunai. Tidak boleh pula menjual kembali barang yang baru dibeli sebelum diterima, serta tidak boleh menukar daging dengan hewan hidup."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (والمتبايعان بالخيار ما لم يتفرقا، ولهما أن يشترطا الخيار إلى ثلاثة أيام، وإذا وجد بالمبيع عيب فللمشتري رده)",
+        "makna_gandul": "Lan wong loro kang adol-tinuku iku nduweni hak khiyar (milih nerusake utawa mbatalake) selagine durung pisah saking panggonan akad. Lan wenang nyaratake khiyar nganti telung dina. Lamun ditemokake cacat ing barang dagangan, sing tuku wenang mbalekake.",
+        "translation": "Penjual dan pembeli memiliki hak khiyar (memilih melanjutkan atau membatalkan) selama belum berpisah dari tempat akad. Keduanya boleh mensyaratkan khiyar maksimal tiga hari. Jika ditemukan cacat pada barang, pembeli berhak mengembalikannya."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Salam (Pesanan), Rahn (Gadai) & Hajr",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (ويصح السلم حالاً ومؤجلاً فيما تكامل فيه خمس شرائط أن يكون مضبوطاً بالصفة وأن يكون جنساً لم يختلط به غيره ولم تدخله النار لإحالته وأن لا يكون معيناً ولا من معين)",
+        "makna_gandul": "Utawi iki iku fashl: Lan sah akad salam (pesanan bayar ngarep) kontan utawa tempo kelawan limang syarat: bisa dipastekake sifate, jenise ora campur karo liyane, ora dimasak geni kanggo ngowahi, dudu barang tertentu, lan dudu saking kebon tertentu.",
+        "translation": "Pasal: Sah hukumnya akad salam (jual beli pesanan dengan pembayaran di muka) baik tunai maupun tempo jika memenuhi lima syarat: spesifikasinya jelas terukur, jenisnya murni tidak tercampur, tidak diolah api untuk mengubah bentuknya, bukan barang spesifik tertentu, dan bukan dari lokasi kebun tertentu."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (وكل ما جاز بيعه جاز رهنه في الديون إذا استقر ثبوتها في الذمة، وللراهن الرجوع فيه ما لم يقبضه، ولا يضمنه المرتهن إلا بالتعدي)",
+        "makna_gandul": "Lan saben-saben barang kang sah didol iku sah digadekake kanggo jaminan utang. Lan barang gadai iku dadi amanah, ora wajib diganti dening wong kang nampa gadai kejaba sebab sembrono/ngrusak.",
+        "translation": "Setiap barang yang sah diperjualbelikan, sah pula digadaikan (rahn) sebagai jaminan utang. Pemberi gadai boleh membatalkan selama barang belum diserahkan, dan penerima gadai tidak menanggung ganti rugi kerusakan kecuali akibat kelalaian."
+      },
+      {
+        "id": 3,
+        "arabic": "(فصل): (والحجر على ستة الصبي والمجنون والسفيه المبذر لماله والمفلس الذي ارتكبته الديون والمريض فيما زاد على الثلث والعبد الذي لم يؤذن له في التجارة)",
+        "makna_gandul": "Lan dicegah nggunakake harta (hajr) ing atase wong enem: bocah cilik, wong edan, wong boros (safih), wong bangkrut kang akeh utange, wong lara banget (ing luwih saking sepertelu hartane), lan budak tanpa izin.",
+        "translation": "Pembatasan wewenang membelanjakan harta (hajr) berlaku atas enam golongan: anak kecil, orang gila, orang boros (safih), orang pailit/bangkrut yang terlilit utang, orang sakit parah (untuk harta melebihi 1/3), dan budak yang tidak diizinkan berdagang."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Shulh, Hawalah, Dhaman, Syirkah & Wakalah",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (ويصح الصلح مع الإقرار في الأموال وما أفضى إليها... وشرائط الحوالة أربعة أشياء رضا المحيل وقبول المحتال وكون الحق مستقراً في الذمة واتفاق ما في ذمة المحيل والمحال عليه في الجنس والنوع والحلول والتأجيل)",
+        "makna_gandul": "Utawi iki iku fashl: Lan sah akad shulh (perdamaian) ing babagan harta sakwise ana pengakuan. Lan syarate hawalah (ngalihake utang) iku papat: ridhane wong kang ngalihake, terimane wong kang duwe piutang, utange wis tetep, lan podo jenise sarta wektu bayare.",
+        "translation": "Pasal: Sah akad damai (shulh) dalam urusan harta setelah adanya pengakuan. Syarat hawalah (pengalihan utang) ada empat: kerelaan pihak pengalih, persetujuan pemberi utang, utang sudah tetap, serta kesamaan jenis, macam, dan jatuh tempo."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (وللشركة خمس شرائط أن تكون على ناض من الدراهم والدنانير وأن يتفقا في الجنس والنوع وأن يخلطا المالين وأن يأذن كل واحد منهما لصاحبه في التصرف وأن يكون الربح والخسران على قدر المالين)",
+        "makna_gandul": "Lan syarate syirkah (kongsi usaha) iku lima: modale arupa uang tunai, podo jenis mata uange, modale dicampur, saben pihak aweh izin ngelola, lan bathi utawa rugine dibagi miturut gedhene modal masing-masing.",
+        "translation": "Syarat syirkah (kerja sama usaha) ada lima: modal berupa uang tunai, sama jenis mata uangnya, modal digabungkan, saling memberi izin mengelola, serta keuntungan dan kerugian dibagi sesuai porsi modal masing-masing."
+      },
+      {
+        "id": 3,
+        "arabic": "(فصل): (وكل ما جاز للإنسان التصرف فيه بنفسه جاز له أن يوكل فيه أو يتوكل، والوكالة عقد جائز لكل منهما فسخها متى شاء وتنفسخ بموت أحدهما)",
+        "makna_gandul": "Lan saben perkara kang wenang ditindakake dhewe iku wenang diwakilake (wakalah). Lan wakalah iku akad jaiz (wenang dibatalake kapan wae dening salah sijine) lan batal sebab matine salah sijine.",
+        "translation": "Setiap urusan yang boleh dilakukan sendiri boleh pula diwakilkan (wakalah). Wakalah bersifat tidak mengikat sehingga masing-masing pihak boleh membatalkannya kapan saja, dan otomatis batal jika salah satunya wafat."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Ariyah (Pinjam), Ghashab & Ijarah (Sewa)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (وكل ما أمكن الانتفاع به مع بقاء عينه جازت إعارته إذا كانت منافعه آثاراً... ومن غصب مالاً لأحد لزمه رده وأرش نقصه وأجرة مثله، فإن تلف ضمنه بمثله إن كان له مثل أو بقيمته)",
+        "makna_gandul": "Utawi iki iku fashl: Saben barang kang bisa dimanfaatake tanpa entek barange iku wenang disilihake ('ariyah). Lan sapane wong kang ngrampas (ghashab) hartane liyan wajib mbalekake sarta ganti rugi kekurangan lan sewane; lamun rusak wajib ngganti barang kang podo utawa regane.",
+        "translation": "Pasal: Setiap barang yang dapat diambil manfaatnya tanpa menghabiskan zatnya boleh dipinjamkan ('ariyah). Barang siapa merampas (ghashab) harta orang lain wajib mengembalikannya beserta ganti rugi penyusutan dan biaya sewanya; jika rusak/hilang wajib mengganti dengan barang serupa atau nilainya."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (وكل ما أمكن الانتفاع به مع بقاء عينه صحت إجارته إذا قدرت منفعته بأحد أمرين بمدة أو عمل، وإطلاقها يقتضي تعجيل الأجرة إلا أن يشترط التأجيل)",
+        "makna_gandul": "Lan saben barang kang bisa dimanfaatake tanpa entek zat e iku sah disewakake (ijarah) lamun manfaate diukur kelawan wektu utawa penggawean. Lan akad sewa iku asale bayar ing ngarep kejaba disyaratake tempo.",
+        "translation": "Setiap barang yang bisa dimanfaatkan tanpa menghabiskan zatnya sah disewakan (ijarah) apabila manfaatnya diukur jelas dengan batas waktu atau jenis pekerjaan. Pembayaran sewa pada dasarnya tunai di muka kecuali disepakati ditangguhkan."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Wakaf, Hibah, Luqathah & Wadi'ah (Penutup Muamalah)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والوقف جائز بثلاث شرائط أن يكون مما ينتفع به مع بقاء عينه وأن يكون على أصل موجود وفرع لا ينقطع وأن لا يكون في محظور، وهو على ما شرط الواقف من تقديم أو تأخير أو تسوية أو تفضيل)",
+        "makna_gandul": "Utawi iki iku fashl: Lan wakaf iku sah kelawan telung syarat: barange awet bisa dimanfaatake, diwakafake maring pihak kang ana lan ora pedhot, lan dudu kanggo perkara haram. Lan pelaksanaan wakaf kudu manut syarate wong kang wakaf.",
+        "translation": "Pasal: Wakaf hukumnya sah dengan tiga syarat: barangnya kekal zatnya saat dimanfaatkan, ditujukan kepada penerima yang ada dan berkesinambungan, serta bukan untuk tujuan maksiat. Pengelolaannya wajib mengikuti syarat yang ditetapkan pewakaf."
+      },
+      {
+        "id": 2,
+        "arabic": "(فصل): (وكل ما جاز بيعه جازت هبته، ولا تلزم الهبة إلا بالقبض، وإذا قبضها الموهوب له لم يكن للواهب أن يرجع فيها إلا أن يكون والداً)",
+        "makna_gandul": "Lan saben barang kang sah didol iku sah dihibahake (diwenehake gratis). Lan hibah durung tetep kejaba wis ditampa. Lamun wis ditampa ora kena dijaluk bali kejaba wong tuwa maring anake.",
+        "translation": "Setiap barang yang sah dijual sah pula dihibahkan. Hibah baru mengikat setelah barang diterima; jika sudah diterima, pemberi tidak boleh menariknya kembali kecuali orang tua kepada anaknya."
+      },
+      {
+        "id": 3,
+        "arabic": "(فصل): (وإذا وجد لقطة في موات أو طريق فله أخذها أو تركها، وأخذها أولى من تركها إن كان على ثقة من القيام بها، وإذا أخذها وجب عليه أن يعرفها سنة... والوديعة أمانة ويستحب قبولها لمن قام بالأمانة فيها)",
+        "makna_gandul": "Lamun nemu barang temuan (luqathah) ing dalan lan dijupuk, wajib diumumake sak taun lawase. Lan titipan (wadi'ah) iku amanah, disunnahake nampa titipan keduwe wong kang bisa njaga amanah.",
+        "translation": "Jika menemukan barang hilang (luqathah) di jalan dan mengambilnya, wajib diumumkan selama satu tahun. Adapun barang titipan (wadi'ah) adalah amanah dan disunnahkan menerimanya bagi orang yang mampu menjaganya."
+      }
+    ]
+  }
+]
