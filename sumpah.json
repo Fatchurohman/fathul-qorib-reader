@@ -1,0 +1,30 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamil Aiman (Hukum Sumpah & Kaffarahnya)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام الأيمان والنذور (لا ينعقد اليمين إلا بالله تعالى أو باسم من أسمائه أو صفة من صفات ذاته، ومن حلف بصدقة ماله فهو مخير بين الصدقة أو كفارة اليمين، ولا شيء في لغو اليمين)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum sumpah lan nadzar. Ora sah sumpah kejaba kelawan nyebut asmane Allah utawa sifate dzate Allah. Lan ora ana kaffarah ing dalem sumpah kang ora disengaja (laghwul yamin).",
+        "translation": "Kitab Hukum-Hukum Sumpah dan Nazar. Sumpah tidak dianggap sah kecuali dengan menyebut nama Allah atau salah satu nama maupun sifat Dzat-Nya. Barang siapa bersumpah akan menyedekahkan hartanya lalu melanggarnya, ia boleh memilih antara bersedekah atau membayar kaffarah sumpah. Tidak ada sanksi bagi sumpah yang terucap tanpa sengaja (laghwul yamin)."
+      },
+      {
+        "id": 2,
+        "arabic": "(وكفارة اليمين هو مخير فيها بين ثلاثة أشياء عتق رقبة مؤمنة أو إطعام عشرة مساكين كل مسكين مداً أو كسوتهم ثوباً ثوباً، فإن لم يجد فصيام ثلاثة أيام)",
+        "makna_gandul": "Lan kaffarah (denda) nglanggar sumpah iku milih salah siji saking telung perkara: merdekakake budak mukmin, utawa aweh mangan sepuluh wong miskin (saben wong sak mud), utawa aweh sandhangan maring sepuluh wong miskin. Lamun ora mampu kabeh mongko pasa telung dina.",
+        "translation": "Kaffarah melanggar sumpah boleh memilih salah satu dari tiga perkara: memerdekakan budak mukmin, atau memberi makan 10 orang miskin (masing-masing 1 mud), atau memberi pakaian kepada 10 orang miskin. Jika tidak mampu semuanya, maka berpuasa selama tiga hari."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Hukum Nazar (Nudzur)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والنذر يلزم في المجازاة على مباح وطاعة... ولا يصح النذر في معصية، ومن نذر ترك مباح لم يلزمه)",
+        "makna_gandul": "Utawi iki iku fashl: Nadzar iku wajib ditetepi lamun arupa janji nglakoni ibadah/ketaatan (kayata: yen aku waras aku bakal pasa). Lan ora sah nadzar nglakoni maksiat, lan ora wajib ditetepi nadzar ninggalake perkara mubah.",
+        "translation": "Pasal: Nazar wajib dipenuhi apabila berupa janji melakukan ketaatan (seperti: 'jika aku sembuh, aku akan berpuasa'). Tidak sah bernazar melakukan kemaksiatan, dan tidak wajib memenuhi nazar untuk meninggalkan perkara mubah."
+      }
+    ]
+  }
+]
