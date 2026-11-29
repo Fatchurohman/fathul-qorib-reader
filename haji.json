@@ -1,0 +1,75 @@
+[
+  {
+    "fashl_title": "Kitab Ahkamil Hajji (Syarat Wajib & Rukun Haji)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "كتاب أحكام الحج (وشرائط وجوب الحج سبعة أشياء الإسلام والبلوغ والعقل والحرية ووجود الزاد والراحلة وتخلية الطريق وإمكان المسير)",
+        "makna_gandul": "Utawi iki iku kitabe piro-piro hukum haji. Lan utawi piro-piro syarate wajibe haji iku pitu perkara: Islam, baligh, duwe akal, merdeka, anane sangu lan kendaraan, amane dalan, lan mungkinge lumaku.",
+        "translation": "Kitab Hukum-Hukum Haji. Syarat wajib haji ada tujuh perkara: Islam, baligh, berakal, merdeka, memiliki bekal dan kendaraan (mampu), aman di perjalanan, dan memungkinkan untuk berangkat."
+      },
+      {
+        "id": 2,
+        "arabic": "(وأركان الحج أربعة) وفي بعض النسخ خمسة (الإحرام مع النية والوقوف بعرفة والطواف بالبيت والسعي بين الصفا والمروة) والحلق أو التقصير والترتيب في معظم الأركان",
+        "makna_gandul": "Lan utawi piro-piro rukune haji iku: ihram sarta niat, wukuf ing Arafah, thawaf ing Ka'bah, sa'i antarane Shafa lan Marwah, cukur rambut, lan tertib ing akeh-akehe rukun.",
+        "translation": "Rukun-rukun haji adalah: ihram disertai niat, wukuf di Arafah, thawaf di Ka'bah, sa'i antara Shafa dan Marwah, mencukur atau memotong rambut (tahallul), dan tertib pada sebagian besar rukun."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Rukun Umrah & Wajib-Wajib Haji",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(وأركان العمرة أربعة الإحرام والطواف والسعي والحلق أو التقصير في أحد القولين) والترتيب بينها",
+        "makna_gandul": "Lan utawi piro-piro rukune umrah iku papat (utawa lima karo tertib): ihram, thawaf, sa'i, lan cukur utawa nggunting rambut.",
+        "translation": "Rukun-rukun umrah ada empat (plus tertib): ihram, thawaf, sa'i, dan mencukur atau memotong rambut."
+      },
+      {
+        "id": 2,
+        "arabic": "(وواجبات الحج غير الأركان ثلاثة أشياء الإحرام من الميقات ورمي الجمار الثلاث والحلق) وكذلك المبيت بمزدلفة والمبيت بمنى وطواف الوداع",
+        "makna_gandul": "Lan utawi piro-piro wajibe haji saliyane rukun iku: ihram saking miqat, mbalang jumrah telu, nginep ing Muzdalifah, nginep ing Mina, lan thawaf wada' (pamitan).",
+        "translation": "Wajib-wajib haji selain rukun adalah: berihram dari miqat, melempar tiga jumrah, bermalam di Muzdalifah, bermalam di Mina, dan thawaf wada' (perpisahan)."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Sunnah-Sunnah Haji",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(وسنن الحج سبع الإفراد وهو تقديم الحج على العمرة، والتلبية، وطواف القدوم، والمبيت بمزدلفة، وركعتا الطواف، والمبيت بمنى، وطواف الوداع)",
+        "makna_gandul": "Lan utawi piro-piro sunnahe haji iku pitu: haji ifrad (ngdisikake haji tinimbang umrah), moco talbiyah, thawaf qudum, sholat rong rakaat sakwise thawaf, lan liya-liyane.",
+        "translation": "Sunnah-sunnah haji antara lain: melaksanakan haji ifrad (mendahulukan haji sebelum umrah), membaca talbiyah, thawaf qudum (selamat datang), sholat sunnah dua rakaat setelah thawaf, dan sunnah-sunnah penyerta lainnya."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Larangan Ihram (Muharramatul Ihram)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (ويحرم على المحرم عشرة أشياء لبس المخيط وتغطية الرأس من الرجل والوجه من المرأة وترجيل الشعر وحلقه وتقليم الأظفار والطيب وقتل الصيد وعقد النكاح والوطء والمباشرة بشهوة)",
+        "makna_gandul": "Utawi iki iku fashl: Lan haram ing atase wong kang ihram opo sepuluh perkara: nganggo klambi jahitan (keduwe lanang), nutup sirah keduwe lanang lan nutup rai keduwe wadon, nyisir lan nyukur rambut, ngethok kuku, nganggo wangi-wangian, mateni buruan darat, akad nikah, jima', lan gepokan kelawan syahwat.",
+        "translation": "Pasal: Haram bagi orang yang sedang berihram sepuluh perkara: memakai pakaian berjahit (bagi laki-laki), menutup kepala bagi laki-laki dan menutup wajah bagi perempuan, menyisir/meminyaki rambut, mencukur rambut, memotong kuku, memakai wewangian, membunuh hewan buruan darat, melangsungkan akad nikah, berhubungan badan, serta bercumbu dengan syahwat."
+      }
+    ]
+  },
+  {
+    "fashl_title": "Fashl: Dam (Denda dalam Haji)",
+    "content_items": [
+      {
+        "id": 1,
+        "arabic": "(فصل): (والدماء الواجبة في الإحرام خمسة أشياء أحدها الدم الواجب بترك نسك وهو على الترتيب شاة فإن لم يجد فصيام عشرة أيام ثلاثة في الحج وسبعة إذا رجع إلى أهله)",
+        "makna_gandul": "Utawi iki iku fashl: Lan piro-piro dam (denda) kang wajib ing dalem ihram iku lima. Kaping pisan dam sebab ninggalake wajib haji (kayata ora ihram saking miqat), yaiku nyembelih wedhus siji; lamun ora mampu mongko pasa sepuluh dina (telung dina nalika haji lan pitung dina sakwise mulih).",
+        "translation": "Pasal: Dam (denda) yang wajib dalam ihram ada lima macam. Pertama, dam karena meninggalkan wajib haji (secara tertib): menyembelih seekor kambing; jika tidak mampu maka berpuasa 10 hari (3 hari saat haji dan 7 hari setelah pulang ke keluarga)."
+      },
+      {
+        "id": 2,
+        "arabic": "(والثاني الدم الواجب بالحلق والترفه وهو على التخيير شاة أو صوم ثلاثة أيام أو التصدق بثلاثة آصع على ستة مساكين... والخامس الدم الواجب بالوطء وهو على الترتيب بدنة فإن لم يجد فبقرة فإن لم يجد فسبع من الغنم)",
+        "makna_gandul": "Kaping pindo dam sebab cukur rambut utawa nganggo wangi-wangian (milih salah siji: wedhus siji, utawa pasa telung dina, utawa sedekah telung sha' maring wong miskin enem). Kaping lima dam sebab jima' sadurunge tahallul awal: nyembelih unta siji, lamun ora mampu sapi siji, lamun ora mampu wedhus pitu.",
+        "translation": "Kedua, dam karena mencukur rambut atau memakai wewangian/pakaian berjahit (boleh memilih): menyembelih seekor kambing, atau puasa 3 hari, atau bersedekah 3 sha' makanan kepada 6 orang miskin. Kelima, dam karena berhubungan badan sebelum tahallul awal (secara tertib): menyembelih seekor unta, jika tidak mampu seekor sapi, jika tidak mampu tujuh ekor kambing."
+      }
+    ]
+  }
+]
